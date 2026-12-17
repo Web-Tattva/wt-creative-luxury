@@ -58,6 +58,7 @@ export function HeroSection({ id, hero, ui }: HeroSectionProps) {
             <div className="pointer-events-auto mt-9 flex flex-wrap items-center gap-x-8 gap-y-4">
               <Link
                 href={hero.primaryCta.href}
+                prefetch={false}
                 className="inline-flex min-h-12 items-center border border-white/80 bg-white px-7 text-xs tracking-[0.22em] text-neutral-900 uppercase transition-colors duration-700 hover:bg-transparent hover:text-white"
               >
                 {hero.primaryCta.label}
@@ -65,6 +66,7 @@ export function HeroSection({ id, hero, ui }: HeroSectionProps) {
               {hero.secondaryCta ? (
                 <Link
                   href={hero.secondaryCta.href}
+                  prefetch={false}
                   className="wt-underline inline-flex min-h-10 items-center text-xs tracking-[0.22em] uppercase"
                 >
                   {hero.secondaryCta.label}

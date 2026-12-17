@@ -62,7 +62,7 @@ export function TestimonialsSection({
                   {item.role}, {item.company}
                 </p>
                 {item.service && serviceNames?.[item.service] ? (
-                  <p className="mt-1 text-sm text-primary italic">{serviceNames[item.service]}</p>
+                  <p className="mt-1 text-sm text-primary">{serviceNames[item.service]}</p>
                 ) : null}
               </figcaption>
             </figure>

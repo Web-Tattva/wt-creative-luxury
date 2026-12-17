@@ -41,7 +41,7 @@ export function ServicesSection({
                 aria-label={`${learnMoreLabel}: ${service.title}`}
                 className="group grid gap-4 py-9 md:grid-cols-12 md:items-baseline md:gap-8 md:py-12"
               >
-                <span className="font-heading text-lg text-primary italic md:col-span-1">
+                <span className="font-heading text-lg text-primary md:col-span-1">
                   {String(idx + 1).padStart(2, "0")}
                 </span>
                 <h3 className="text-3xl leading-tight transition-transform duration-1000 ease-brand group-hover:translate-x-2 md:col-span-5 md:text-4xl">

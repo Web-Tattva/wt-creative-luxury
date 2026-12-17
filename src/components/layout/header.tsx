@@ -14,13 +14,13 @@ export function Header({ site }: { site: Site }) {
       <Container className="flex h-header items-center justify-between gap-4">
         <SiteLogo site={site} homeLabel={ui.home} preload />
 
-        <nav aria-label={ui.menuTitle} className="hidden lg:block">
+        <nav aria-label={ui.menuTitle} className="hidden xl:block">
           <NavLinks links={nav.main} className="flex items-center gap-2" externalLabel={ui.externalLinkSuffix} />
         </nav>
 
         <div className="flex items-center gap-1">
           {site.features.themeToggle ? <ThemeToggle label={ui.toggleTheme} /> : null}
-          <Button asChild variant="outline" className="ml-3 hidden h-10 rounded-none border-foreground/70 bg-transparent px-5 text-xs tracking-[0.2em] uppercase shadow-none transition-colors duration-700 hover:bg-foreground hover:text-background lg:inline-flex">
+          <Button asChild variant="outline" className="ml-3 hidden h-10 rounded-none border-foreground/70 bg-transparent px-5 text-xs tracking-[0.2em] uppercase shadow-none transition-colors duration-700 hover:bg-foreground hover:text-background xl:inline-flex">
             <SmartLink href={nav.cta.href} externalLabel={ui.externalLinkSuffix}>
               {nav.cta.label}
             </SmartLink>

@@ -1,18 +1,34 @@
-# Image Regeneration Prompts (`images.md`)
+# Image regeneration prompts
 
-Use these prompts when adapting `wt-creative-editorial` to a new niche or regenerating `public/images/*.webp` (run `pnpm images` after dropping JPG/PNG files into `public/images/`).
+One prompt per file in `public/images/`, for regenerating or re-shooting the demo images (AI image tool or stock search). Keep the frame ratio, export JPG/PNG into `public/images/`, then run `pnpm images` to convert to WebP. Keep each file under ~200 KB and update `width`/`height` in the JSON if the size changes. Style for all images: calm, minimal luxury interiors, natural light, muted warm palette, no logos, no readable text.
 
-- `hero-showreel.webp` (1600×900): Editorial wide shot of a modern Indian creative studio team reviewing bold print layouts and campaign storyboards on a long timber table, warm natural daylight, crisp architectural shadows, no visible logos.
-- `about-studio.webp` (1200×900): Designers and strategists collaborating in a sunlit Bengaluru agency loft with moodboards, typography specimens, and laptops, editorial documentary photography.
-- `work-1.webp` (1200×900): Minimalist specialty coffee bags and kraft editorial packaging arranged on a travertine surface with dramatic directional studio lighting.
-- `work-2.webp` (1200×900): Overhead flat-lay of brand guidelines booklet, colour swatches, and digital campaign tablet mockups on a matte stone desk.
-- `work-3.webp` (1200×900): High-contrast Swiss editorial poster and fintech brand identity stationery resting on an architectural concrete plinth.
-- `work-4.webp` (1200×900): Sleek laptop displaying a clean editorial web dashboard in a modern studio, soft side light, neutral palette.
-- `work-5.webp` (1200×900): Amber glass botanical skincare bottles on warm sandstone with dried leaves and crisp afternoon shadows, editorial product photography.
-- `work-6.webp` (1200×900): Behind-the-scenes studio camera rig and colour-graded monitor framing a short-form vertical brand film.
-- `journal-1.webp` (1200×800): Close-up of a strategist's desk with an open notebook, fountain pen, and analytics charts on a matte display.
-- `journal-2.webp` (1200×800): Printed typography specimen sheets and Pantone-style colour cards fanned out on a dark charcoal desk.
-- `journal-3.webp` (1200×800): Clean editorial studio wall with pinned strategy notes and content architecture diagrams in soft daylight.
-- `team-1.webp` (900×1100): Editorial three-quarter portrait in a neutral linen blazer against a warm plaster studio wall, soft window light.
-- `team-2.webp` (900×1100): Editorial studio portrait of a creative director beside a drafting table, understated monochrome styling.
-- `team-3.webp` (900×1100): Editorial studio portrait in smart casual attire against a textured concrete studio backdrop, natural lighting.
+- `hero-1.webp` (1400×875): Bright, airy living room with soft white walls, linen sofa and sheer curtains, morning daylight, calm minimal luxury interior, wide 16:10 frame, no people, no logos.
+- `hero-2.webp` (1400×875): Warm contemporary living room with oak joinery, textured neutral upholstery and layered lamps at dusk, quiet luxury interior photography, wide 16:10 frame.
+- `hero-3.webp` (1400×875): Minimalist living room with travertine coffee table, sculptural armchair and large window, muted palette, editorial interior photography, wide 16:10 frame.
+- `about-studio.webp` (960×1200): Interior designers reviewing colour swatches and material samples on a large table, high-angle view, soft daylight, faces not the focus, portrait 4:5.
+- `work-residence.webp` (960×1200): Modern Indian apartment living room in neutral tones with a long window wall and limewashed plaster, portrait 4:5, interior architecture photography.
+- `work-residence-2.webp` (1280×853): Indian living room with sheesham wood accents, low seating and brass details, warm daylight, landscape 3:2.
+- `work-residence-3.webp` (1280×853): Minimal reading nook with built-in timber shelving and a linen armchair, quiet light, landscape 3:2.
+- `work-residence-4.webp` (1280×853): Calm bedroom with bed facing tall windows and sheer curtains, neutral linens, portrait 3:4.
+- `work-villa.webp` (960×1200): Sunlit courtyard seen through a deep concrete opening, tree and garden beyond, strong shadows, portrait 4:5.
+- `work-villa-2.webp` (900×1200): Serene villa courtyard with a plunge pool and a palm tree, white walls, landscape 3:2.
+- `work-villa-3.webp` (1280×853): Spacious bathroom with a freestanding white bathtub and stone basin, soft daylight, landscape 3:2.
+- `work-villa-4.webp` (900×1200): Rustic guest room with timber ceiling, handloom textiles and a window to greenery, portrait 3:4.
+- `work-kitchen.webp` (960×1200): Luxury modern kitchen with a stone island, handleless matte cabinetry and pendant lights, portrait 4:5.
+- `work-kitchen-2.webp` (1280×853): Modern kitchen counter with integrated appliances and warm wood fronts, landscape 3:2.
+- `work-kitchen-3.webp` (900×1200): Close detail of a kitchen countertop with veined stone and brushed brass tap, landscape 3:2.
+- `work-hotel.webp` (960×1200): Boutique heritage hotel interior in Rajasthan with arches, carved stone and soft lamplight, portrait 4:5.
+- `work-hotel-2.webp` (1280×853): Heritage hotel lobby with sandstone arches, antique furniture and patterned floor, landscape 3:2.
+- `work-hotel-3.webp` (900×1200): Elegant dining room in a heritage hotel with long table and painted walls, landscape 3:2.
+- `work-office.webp` (960×1200): Minimalist conference room with timber table, quiet upholstered chairs and diffused light, portrait 4:5.
+- `work-office-2.webp` (1280×853): Calm office interior with acoustic panels, oak desks and plants, landscape 3:2.
+- `work-office-3.webp` (900×1200): Private office corner with a leather armchair and monitor on a timber desk, landscape 3:2.
+- `work-suite.webp` (960×1200): Bedroom with brown linen throw pillows on a white bed, warm side light, portrait 4:5.
+- `work-suite-2.webp` (900×1200): Luxurious modern bathroom with marble surfaces and backlit mirror, landscape 3:2.
+- `work-suite-3.webp` (1280×853): Dining area beside a staircase with pendant light and timber table, landscape 3:2.
+- `team-1.webp` (720×900): Close-up of a designer's hands sketching on architectural floor plans, no face, portrait 4:5.
+- `team-2.webp` (720×900): Paint chips, paper and material samples arranged on a desk, soft daylight, portrait 4:5.
+- `team-3.webp` (720×900): Textile swatches and paper illustrations on a workroom desk, portrait 4:5.
+- `journal-materials.webp` (1200×800): Close-up of stone, wood and fabric samples on a table, editorial flat-lay, landscape 3:2.
+- `journal-layout.webp` (1200×800): Architect working on printed floor plans with pencil and scale ruler, landscape 3:2.
+- `journal-lighting.webp` (1200×800): Modern luxury kitchen at dusk with pendants and concealed strip lighting, landscape 3:2.

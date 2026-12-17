@@ -32,7 +32,7 @@ export function ProcessSection({ id, tone = "default", copy, steps }: ProcessSec
                 <span className="relative hidden size-9 items-center justify-center rounded-full border border-primary bg-background text-primary md:inline-flex">
                   <Icon name={step.icon} className="size-4" />
                 </span>
-                <span className="font-heading text-lg text-primary italic">{step.step}</span>
+                <span className="font-heading text-lg text-primary">{step.step}</span>
               </div>
               <h3 className="mt-5 text-3xl">{step.title}</h3>
               <p className="mt-3 leading-relaxed text-muted-foreground">{step.description}</p>

@@ -10,7 +10,6 @@ const heading = Cormorant_Garamond({
   subsets: ["latin"],
   variable: "--wt-font-heading",
   weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
   display: "swap",
 });
 

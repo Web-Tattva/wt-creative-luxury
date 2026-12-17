@@ -30,7 +30,7 @@ export function MarqueeSection({ id, tone = "default", items }: MarqueeSectionPr
             >
               {items.map((item, idx) => (
                 <span key={`${dup}-${idx}`} className="inline-flex items-center gap-10 px-5 md:gap-14 md:px-7">
-                  <span className="font-heading text-3xl text-foreground/80 italic md:text-5xl">{item}</span>
+                  <span className="font-heading text-3xl text-foreground/80 md:text-5xl">{item}</span>
                   <span className="size-1.5 rounded-full bg-primary/60" />
                 </span>
               ))}

@@ -312,22 +312,22 @@
           {
             "src": "/images/hero-1.webp",
             "alt": "Soft white living room with linen sofas and sheer curtains filtering daylight",
-            "width": 1600,
-            "height": 1000,
+            "width": 1400,
+            "height": 875,
             "caption": "Prabhat Road Apartment, Pune"
           },
           {
             "src": "/images/hero-2.webp",
             "alt": "Warm Indian living room with fluted wood panelling, cove lighting and a cream sofa",
-            "width": 1600,
-            "height": 1000,
+            "width": 1400,
+            "height": 875,
             "caption": "Kalyani Nagar Residence, Pune"
           },
           {
             "src": "/images/hero-3.webp",
             "alt": "Grey sectional sofa with ochre cushions and a stone-topped coffee table",
-            "width": 1600,
-            "height": 1000,
+            "width": 1400,
+            "height": 875,
             "caption": "Baner Family Home, Pune"
           }
         ],
@@ -340,8 +340,8 @@
           "poster": {
             "src": "/images/work-hotel-2.webp",
             "alt": "Heritage hotel lobby with sandstone arches, patterned floor and brass chandeliers",
-            "width": 1400,
-            "height": 933
+            "width": 1280,
+            "height": 853
           }
         },
         "highlights": [
@@ -441,8 +441,8 @@
         "image": {
           "src": "/images/about-studio.webp",
           "alt": "Designers comparing colour swatches and material samples on a studio table",
-          "width": 1200,
-          "height": 1500
+          "width": 960,
+          "height": 1200
         }
       },
       "values": {

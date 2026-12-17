@@ -15,7 +15,7 @@ import type { SectionBaseProps } from "./types";
 const label = "text-xs tracking-[0.22em] uppercase text-muted-foreground";
 
 function Numeral({ n }: { n: string }) {
-  return <p className="font-heading text-lg text-primary italic">{n}</p>;
+  return <p className="font-heading text-lg text-primary">{n}</p>;
 }
 
 /** Case study opening: quiet text column beside a tall cover image, then key figures. */
@@ -187,7 +187,7 @@ export function CaseResultsSection({
           <h2 id={id} className="mt-3 text-4xl md:text-5xl">
             {title}
           </h2>
-          <p className="mt-8 font-heading text-3xl leading-snug italic">{work.results.headline}</p>
+          <p className="mt-8 font-heading text-3xl leading-snug">{work.results.headline}</p>
           <p className="mt-5 leading-relaxed text-muted-foreground">{work.results.summary}</p>
         </Reveal>
         <Reveal className="lg:col-span-6 lg:col-start-7" delay={0.15}>

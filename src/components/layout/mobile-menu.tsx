@@ -34,7 +34,7 @@ export function MobileMenu({ links, cta, title, openLabel, closeLabel, externalL
       side="right"
       className="w-[85vw] max-w-sm"
       trigger={
-        <Button variant="ghost" size="icon" className="size-10 lg:hidden" aria-label={openLabel}>
+        <Button variant="ghost" size="icon" className="size-10 xl:hidden" aria-label={openLabel}>
           <Menu className="size-6" aria-hidden="true" />
         </Button>
       }

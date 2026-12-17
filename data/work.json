@@ -10,8 +10,8 @@
     "cover": {
       "src": "/images/work-residence.webp",
       "alt": "Neutral living room with geometric wall panelling, a low marble table and cream sofa",
-      "width": 1200,
-      "height": 1500
+      "width": 960,
+      "height": 1200
     },
     "featured": true,
     "sample": true,
@@ -60,22 +60,22 @@
       {
         "src": "/images/work-residence-2.webp",
         "alt": "Living room with fluted sheesham wall panels and a cream boucle sofa",
-        "width": 1400,
-        "height": 933,
+        "width": 1280,
+        "height": 853,
         "caption": "Fluted sheesham panels hide the storage and soften the acoustics."
       },
       {
         "src": "/images/work-residence-3.webp",
         "alt": "Minimal dining corner with pale oak chairs and a small plant on a console",
-        "width": 1400,
-        "height": 933,
+        "width": 1280,
+        "height": 853,
         "caption": "A pared-back breakfast corner beside the kitchen."
       },
       {
         "src": "/images/work-residence-4.webp",
         "alt": "Bedroom with stone-clad wall, upholstered bed and sheer curtains",
-        "width": 1400,
-        "height": 933,
+        "width": 1280,
+        "height": 853,
         "caption": "The main bedroom: stone, linen and very little else."
       }
     ],
@@ -104,8 +104,8 @@
     "cover": {
       "src": "/images/work-villa.webp",
       "alt": "Doorway framing a sunlit courtyard path lined with trees",
-      "width": 1200,
-      "height": 1500
+      "width": 960,
+      "height": 1200
     },
     "featured": true,
     "sample": true,
@@ -154,22 +154,22 @@
       {
         "src": "/images/work-villa-2.webp",
         "alt": "Pink courtyard with arched colonnade, palm trees and a reflecting pool",
-        "width": 1000,
-        "height": 1333,
+        "width": 900,
+        "height": 1200,
         "caption": "The courtyard pool, shaded by palms by mid-afternoon."
       },
       {
         "src": "/images/work-villa-3.webp",
         "alt": "Bright bathroom with a white soaking tub and patterned tile walls",
-        "width": 1400,
-        "height": 933,
+        "width": 1280,
+        "height": 853,
         "caption": "A guest bathroom in patterned tile and white terrazzo."
       },
       {
         "src": "/images/work-villa-4.webp",
         "alt": "Rustic room with wooden ceiling, woven rug and a cane chair",
-        "width": 1000,
-        "height": 1333,
+        "width": 900,
+        "height": 1200,
         "caption": "A reading room under the original timber roof."
       }
     ],
@@ -198,8 +198,8 @@
     "cover": {
       "src": "/images/work-kitchen.webp",
       "alt": "Minimal kitchen with handle-less cabinets and a veined marble backsplash",
-      "width": 1200,
-      "height": 1500
+      "width": 960,
+      "height": 1200
     },
     "featured": true,
     "sample": true,
@@ -248,15 +248,15 @@
       {
         "src": "/images/work-kitchen-2.webp",
         "alt": "Dark kitchen with wood-grain tall units and a built-in oven",
-        "width": 1400,
-        "height": 933,
+        "width": 1280,
+        "height": 853,
         "caption": "The wet kitchen: tough, warm and easy to clean."
       },
       {
         "src": "/images/work-kitchen-3.webp",
         "alt": "White kitchen counter by a large window with an induction hob",
-        "width": 1000,
-        "height": 1333,
+        "width": 900,
+        "height": 1200,
         "caption": "A prep counter by the window for morning light."
       }
     ],
@@ -284,8 +284,8 @@
     "cover": {
       "src": "/images/work-hotel.webp",
       "alt": "Heritage hotel lounge with painted ceilings, chandelier and soft seating",
-      "width": 1200,
-      "height": 1500
+      "width": 960,
+      "height": 1200
     },
     "featured": true,
     "sample": true,
@@ -334,15 +334,15 @@
       {
         "src": "/images/work-hotel-2.webp",
         "alt": "Hotel lobby with sandstone arches, patterned floor and brass lanterns",
-        "width": 1400,
-        "height": 933,
+        "width": 1280,
+        "height": 853,
         "caption": "The lobby, with its original arches and restored floor."
       },
       {
         "src": "/images/work-hotel-3.webp",
         "alt": "Hallway under a crystal chandelier leading to a sitting room",
-        "width": 1000,
-        "height": 1333,
+        "width": 900,
+        "height": 1200,
         "caption": "A restored hallway leading to the library."
       }
     ],
@@ -371,8 +371,8 @@
     "cover": {
       "src": "/images/work-office.webp",
       "alt": "Meeting room with a long timber table, black chairs and a pendant lamp",
-      "width": 1200,
-      "height": 1500
+      "width": 960,
+      "height": 1200
     },
     "featured": true,
     "sample": true,
@@ -421,15 +421,15 @@
       {
         "src": "/images/work-office-2.webp",
         "alt": "Open office floor with glass walls, columns and modern workstations",
-        "width": 1400,
-        "height": 933,
+        "width": 1280,
+        "height": 853,
         "caption": "The open floor, with all workstations along the window."
       },
       {
         "src": "/images/work-office-3.webp",
         "alt": "Quiet desk with a monitor and a plant in soft evening light",
-        "width": 1000,
-        "height": 1333,
+        "width": 900,
+        "height": 1200,
         "caption": "A partner's cabin at dusk."
       }
     ],
@@ -457,8 +457,8 @@
     "cover": {
       "src": "/images/work-suite.webp",
       "alt": "Bedroom with a quilted headboard wall, crystal chandelier and long curtains",
-      "width": 1200,
-      "height": 1500
+      "width": 960,
+      "height": 1200
     },
     "featured": false,
     "sample": true,
@@ -507,15 +507,15 @@
       {
         "src": "/images/work-suite-2.webp",
         "alt": "Dark marble bathroom with a stone vanity and warm cove lighting",
-        "width": 1000,
-        "height": 1333,
+        "width": 900,
+        "height": 1200,
         "caption": "The new bathroom, now on the outer wall with a window."
       },
       {
         "src": "/images/work-suite-3.webp",
         "alt": "Bright dining area under a staircase with a glass chandelier",
-        "width": 1400,
-        "height": 933,
+        "width": 1280,
+        "height": 853,
         "caption": "Downstairs, the dining room was refreshed to match."
       }
     ],
