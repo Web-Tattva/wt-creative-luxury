@@ -1,0 +1,535 @@
+[
+  {
+    "slug": "kalyani-nagar-residence",
+    "title": "A Light-Filled Family Apartment",
+    "client": "The Mehta Family",
+    "year": "2026",
+    "category": "residential",
+    "categoryLabel": "Residential",
+    "summary": "A 4 BHK in Kalyani Nagar, opened up around one long window wall, with limewashed walls, sheesham joinery and a quiet reading nook.",
+    "cover": {
+      "src": "/images/work-residence.webp",
+      "alt": "Neutral living room with geometric wall panelling, a low marble table and cream sofa",
+      "width": 1200,
+      "height": 1500
+    },
+    "featured": true,
+    "sample": true,
+    "metrics": [
+      {
+        "value": "2,450",
+        "label": "Square feet"
+      },
+      {
+        "value": "7 months",
+        "label": "Shell to handover"
+      },
+      {
+        "value": "38",
+        "label": "Bespoke pieces"
+      }
+    ],
+    "brief": {
+      "challenge": "A bare-shell apartment with deep, dark rooms. The family of five wanted calm shared spaces, a home office for two, and a pooja room that felt part of the home rather than an afterthought.",
+      "approach": "We removed two partition walls to pull daylight deep into the plan, then used a restrained palette of limewash, oiled sheesham and handloom cotton so the light does the decorating.",
+      "deliverables": [
+        "Space planning and civil drawings",
+        "Bespoke sheesham joinery",
+        "Lighting design",
+        "Furniture, art and soft furnishing"
+      ]
+    },
+    "processSteps": [
+      {
+        "phase": "Weeks 1–4",
+        "title": "Listening and planning",
+        "detail": "Three long conversations with the family, a daylight study and four layout options."
+      },
+      {
+        "phase": "Weeks 5–10",
+        "title": "Material and joinery design",
+        "detail": "Sample boards for every room and full-size mock-ups of the wardrobe shutters."
+      },
+      {
+        "phase": "Months 3–7",
+        "title": "Build and styling",
+        "detail": "Daily site supervision, weekly walkthroughs and a final two-day styling install."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/work-residence-2.webp",
+        "alt": "Living room with fluted sheesham wall panels and a cream boucle sofa",
+        "width": 1400,
+        "height": 933,
+        "caption": "Fluted sheesham panels hide the storage and soften the acoustics."
+      },
+      {
+        "src": "/images/work-residence-3.webp",
+        "alt": "Minimal dining corner with pale oak chairs and a small plant on a console",
+        "width": 1400,
+        "height": 933,
+        "caption": "A pared-back breakfast corner beside the kitchen."
+      },
+      {
+        "src": "/images/work-residence-4.webp",
+        "alt": "Bedroom with stone-clad wall, upholstered bed and sheer curtains",
+        "width": 1400,
+        "height": 933,
+        "caption": "The main bedroom: stone, linen and very little else."
+      }
+    ],
+    "results": {
+      "headline": "A home that feels twice its size, and half as busy.",
+      "summary": "Opening the plan and editing the palette let daylight reach every room before noon.",
+      "outcomes": [
+        "Daylight reaches the living room for nine hours a day",
+        "Storage increased by 40% without adding a single tall cupboard",
+        "Handed over two weeks ahead of the family's move-in date"
+      ]
+    },
+    "services": [
+      "full-home-interiors",
+      "bespoke-furniture"
+    ]
+  },
+  {
+    "slug": "alibaug-courtyard-villa",
+    "title": "A Courtyard Villa by the Sea",
+    "client": "Private Client",
+    "year": "2025",
+    "category": "residential",
+    "categoryLabel": "Residential",
+    "summary": "A weekend home in Alibaug arranged around a shaded courtyard, with terracotta, kota stone and wide verandas that keep the rooms cool.",
+    "cover": {
+      "src": "/images/work-villa.webp",
+      "alt": "Doorway framing a sunlit courtyard path lined with trees",
+      "width": 1200,
+      "height": 1500
+    },
+    "featured": true,
+    "sample": true,
+    "metrics": [
+      {
+        "value": "5,800",
+        "label": "Square feet"
+      },
+      {
+        "value": "14 months",
+        "label": "Design and build"
+      },
+      {
+        "value": "4°C",
+        "label": "Cooler indoors"
+      }
+    ],
+    "brief": {
+      "challenge": "A Mumbai family wanted a weekend villa that stayed cool without running air-conditioning all day, and felt rooted in the Konkan coast.",
+      "approach": "We worked with the architect to centre the plan on an open courtyard and pool, using deep verandas, jaali screens and local materials that breathe.",
+      "deliverables": [
+        "Interior architecture",
+        "Courtyard and pool styling",
+        "Bathrooms and kitchen",
+        "Furniture and lighting"
+      ]
+    },
+    "processSteps": [
+      {
+        "phase": "Months 1–3",
+        "title": "Climate and site study",
+        "detail": "Sun paths, breeze direction and a material palette sourced within 200 km."
+      },
+      {
+        "phase": "Months 4–8",
+        "title": "Detailed design",
+        "detail": "Jaali screens, built-in seating and bathrooms drawn to the millimetre."
+      },
+      {
+        "phase": "Months 9–14",
+        "title": "Craft and install",
+        "detail": "Local masons and carpenters, with weekly studio visits to site."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/work-villa-2.webp",
+        "alt": "Pink courtyard with arched colonnade, palm trees and a reflecting pool",
+        "width": 1000,
+        "height": 1333,
+        "caption": "The courtyard pool, shaded by palms by mid-afternoon."
+      },
+      {
+        "src": "/images/work-villa-3.webp",
+        "alt": "Bright bathroom with a white soaking tub and patterned tile walls",
+        "width": 1400,
+        "height": 933,
+        "caption": "A guest bathroom in patterned tile and white terrazzo."
+      },
+      {
+        "src": "/images/work-villa-4.webp",
+        "alt": "Rustic room with wooden ceiling, woven rug and a cane chair",
+        "width": 1000,
+        "height": 1333,
+        "caption": "A reading room under the original timber roof."
+      }
+    ],
+    "results": {
+      "headline": "Rooms that stay cool through a Konkan May.",
+      "summary": "Passive cooling, local stone and cross-ventilation do most of the work.",
+      "outcomes": [
+        "Indoor temperatures about 4°C below outdoors at 3 pm in May",
+        "Air-conditioning used only in bedrooms at night",
+        "80% of materials sourced within 200 km of site"
+      ]
+    },
+    "services": [
+      "full-home-interiors",
+      "styling-and-art"
+    ]
+  },
+  {
+    "slug": "baner-penthouse-kitchen",
+    "title": "A Marble and Brass Penthouse Kitchen",
+    "client": "The Iyer Family",
+    "year": "2026",
+    "category": "kitchens",
+    "categoryLabel": "Kitchens",
+    "summary": "A modular kitchen with handle-less shutters, a book-matched marble backsplash and a hidden scullery for everyday Indian cooking.",
+    "cover": {
+      "src": "/images/work-kitchen.webp",
+      "alt": "Minimal kitchen with handle-less cabinets and a veined marble backsplash",
+      "width": 1200,
+      "height": 1500
+    },
+    "featured": true,
+    "sample": true,
+    "metrics": [
+      {
+        "value": "320",
+        "label": "Square feet"
+      },
+      {
+        "value": "9 weeks",
+        "label": "Order to install"
+      },
+      {
+        "value": "2",
+        "label": "Kitchens in one"
+      }
+    ],
+    "brief": {
+      "challenge": "The family wanted a show kitchen open to the living room, but also cook two full Indian meals a day with all the heat, spice and storage that needs.",
+      "approach": "We split the room into a quiet front kitchen in marble and matte lacquer and a hard-working wet kitchen behind a pocket door.",
+      "deliverables": [
+        "Modular kitchen design",
+        "Appliance planning",
+        "Wet kitchen and scullery",
+        "Lighting and ventilation"
+      ]
+    },
+    "processSteps": [
+      {
+        "phase": "Weeks 1–2",
+        "title": "Cooking audit",
+        "detail": "We cooked with the family for a morning and listed every vessel they own."
+      },
+      {
+        "phase": "Weeks 3–5",
+        "title": "Design and samples",
+        "detail": "Shutter, stone and hardware samples approved in our material library."
+      },
+      {
+        "phase": "Weeks 6–9",
+        "title": "Factory and install",
+        "detail": "Factory-made modules, installed and commissioned in nine working days."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/work-kitchen-2.webp",
+        "alt": "Dark kitchen with wood-grain tall units and a built-in oven",
+        "width": 1400,
+        "height": 933,
+        "caption": "The wet kitchen: tough, warm and easy to clean."
+      },
+      {
+        "src": "/images/work-kitchen-3.webp",
+        "alt": "White kitchen counter by a large window with an induction hob",
+        "width": 1000,
+        "height": 1333,
+        "caption": "A prep counter by the window for morning light."
+      }
+    ],
+    "results": {
+      "headline": "A show kitchen that is actually cooked in.",
+      "summary": "Separating display from daily cooking kept the open kitchen spotless.",
+      "outcomes": [
+        "Storage for 240+ vessels, all reachable without a step stool",
+        "Front kitchen stays clear during daily cooking",
+        "Installed in nine working days with no wet work"
+      ]
+    },
+    "services": [
+      "modular-kitchens"
+    ]
+  },
+  {
+    "slug": "bikaner-heritage-hotel",
+    "title": "Restoring a Heritage Haveli Hotel",
+    "client": "Haveli Sandhya Hotels",
+    "year": "2025",
+    "category": "hospitality",
+    "categoryLabel": "Hospitality",
+    "summary": "Twenty-two rooms, a lobby and a dining hall in a 1920s sandstone haveli, restored with local craftspeople and quietly modern comforts.",
+    "cover": {
+      "src": "/images/work-hotel.webp",
+      "alt": "Heritage hotel lounge with painted ceilings, chandelier and soft seating",
+      "width": 1200,
+      "height": 1500
+    },
+    "featured": true,
+    "sample": true,
+    "metrics": [
+      {
+        "value": "22",
+        "label": "Guest rooms"
+      },
+      {
+        "value": "86%",
+        "label": "Occupancy, year one"
+      },
+      {
+        "value": "40+",
+        "label": "Artisans involved"
+      }
+    ],
+    "brief": {
+      "challenge": "The owners wanted to reopen their family haveli as a boutique hotel without losing the painted ceilings, sandstone arches and original floors.",
+      "approach": "We restored first and added second: original surfaces conserved, with new lighting, bathrooms and furniture designed to sit quietly beside them.",
+      "deliverables": [
+        "Conservation-led interior design",
+        "Guest rooms and bathrooms",
+        "Lobby, dining and courtyard",
+        "FF&E procurement"
+      ]
+    },
+    "processSteps": [
+      {
+        "phase": "Months 1–4",
+        "title": "Survey and conservation plan",
+        "detail": "Every ceiling, floor and door photographed, catalogued and graded."
+      },
+      {
+        "phase": "Months 5–10",
+        "title": "Design and prototypes",
+        "detail": "A full mock-up room built and slept in before ordering the rest."
+      },
+      {
+        "phase": "Months 11–18",
+        "title": "Restoration and fit-out",
+        "detail": "Forty local artisans working alongside our site team."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/work-hotel-2.webp",
+        "alt": "Hotel lobby with sandstone arches, patterned floor and brass lanterns",
+        "width": 1400,
+        "height": 933,
+        "caption": "The lobby, with its original arches and restored floor."
+      },
+      {
+        "src": "/images/work-hotel-3.webp",
+        "alt": "Hallway under a crystal chandelier leading to a sitting room",
+        "width": 1000,
+        "height": 1333,
+        "caption": "A restored hallway leading to the library."
+      }
+    ],
+    "results": {
+      "headline": "A haveli that earns its keep, and keeps its soul.",
+      "summary": "Guests come for the history and stay for the comfort.",
+      "outcomes": [
+        "86% average occupancy in the first year after reopening",
+        "Featured in two national travel magazines (sample)",
+        "Original painted ceilings conserved in all public rooms"
+      ]
+    },
+    "services": [
+      "hospitality-design",
+      "styling-and-art"
+    ]
+  },
+  {
+    "slug": "law-chambers-workplace",
+    "title": "A Calm Workplace for a Law Practice",
+    "client": "Deshpande & Rao Advocates",
+    "year": "2024",
+    "category": "workplace",
+    "categoryLabel": "Workplace",
+    "summary": "Chambers for 30 lawyers in Bund Garden, with acoustic timber, generous daylight and meeting rooms that feel more like libraries than boardrooms.",
+    "cover": {
+      "src": "/images/work-office.webp",
+      "alt": "Meeting room with a long timber table, black chairs and a pendant lamp",
+      "width": 1200,
+      "height": 1500
+    },
+    "featured": true,
+    "sample": true,
+    "metrics": [
+      {
+        "value": "6,200",
+        "label": "Square feet"
+      },
+      {
+        "value": "30",
+        "label": "Workstations"
+      },
+      {
+        "value": "11 weeks",
+        "label": "Fit-out"
+      }
+    ],
+    "brief": {
+      "challenge": "The firm needed private, quiet rooms for client conversations and focused work, without the closed, dark corridors of their old chambers.",
+      "approach": "We used glass with timber-slat screening for privacy, put shared spaces on the window line and kept cabins to the core.",
+      "deliverables": [
+        "Workplace planning",
+        "Acoustic design",
+        "Furniture and joinery",
+        "Lighting and signage"
+      ]
+    },
+    "processSteps": [
+      {
+        "phase": "Weeks 1–3",
+        "title": "How the firm works",
+        "detail": "Interviews with partners, associates and support staff."
+      },
+      {
+        "phase": "Weeks 4–6",
+        "title": "Design and approvals",
+        "detail": "Layouts, acoustic specifications and society approvals."
+      },
+      {
+        "phase": "Weeks 7–17",
+        "title": "Fit-out",
+        "detail": "Night and weekend work so the old chambers kept running."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/work-office-2.webp",
+        "alt": "Open office floor with glass walls, columns and modern workstations",
+        "width": 1400,
+        "height": 933,
+        "caption": "The open floor, with all workstations along the window."
+      },
+      {
+        "src": "/images/work-office-3.webp",
+        "alt": "Quiet desk with a monitor and a plant in soft evening light",
+        "width": 1000,
+        "height": 1333,
+        "caption": "A partner's cabin at dusk."
+      }
+    ],
+    "results": {
+      "headline": "Quieter rooms, brighter days.",
+      "summary": "Partners report clients lingering after meetings, which is the point.",
+      "outcomes": [
+        "Speech privacy rating improved from poor to good in all cabins",
+        "Every workstation within 6 metres of a window",
+        "Completed with zero days of lost practice time"
+      ]
+    },
+    "services": [
+      "workplace-design"
+    ]
+  },
+  {
+    "slug": "aundh-bungalow-suite",
+    "title": "A Main Suite in an Aundh Bungalow",
+    "client": "Dr. & Mrs. Joshi",
+    "year": "2024",
+    "category": "residential",
+    "categoryLabel": "Residential",
+    "summary": "A bedroom, dressing room and marble bathroom reworked into one calm suite, with soft wall upholstery and warm, low evening light.",
+    "cover": {
+      "src": "/images/work-suite.webp",
+      "alt": "Bedroom with a quilted headboard wall, crystal chandelier and long curtains",
+      "width": 1200,
+      "height": 1500
+    },
+    "featured": false,
+    "sample": true,
+    "metrics": [
+      {
+        "value": "780",
+        "label": "Square feet"
+      },
+      {
+        "value": "10 weeks",
+        "label": "Start to finish"
+      },
+      {
+        "value": "3",
+        "label": "Rooms joined"
+      }
+    ],
+    "brief": {
+      "challenge": "Three small, disconnected rooms on the first floor of a 1990s bungalow, with poor ventilation and a cramped bathroom.",
+      "approach": "We joined the rooms into one suite with a walk-through dressing room, and moved the bathroom to the outer wall for daylight and air.",
+      "deliverables": [
+        "Layout redesign",
+        "Bathroom design",
+        "Wardrobes and dressing room",
+        "Lighting and soft furnishing"
+      ]
+    },
+    "processSteps": [
+      {
+        "phase": "Weeks 1–2",
+        "title": "Survey and plan",
+        "detail": "Structural check and three layout options."
+      },
+      {
+        "phase": "Weeks 3–4",
+        "title": "Design and samples",
+        "detail": "Stone, fabric and lighting approved in one long studio session."
+      },
+      {
+        "phase": "Weeks 5–10",
+        "title": "Build",
+        "detail": "Done while the family lived downstairs."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/work-suite-2.webp",
+        "alt": "Dark marble bathroom with a stone vanity and warm cove lighting",
+        "width": 1000,
+        "height": 1333,
+        "caption": "The new bathroom, now on the outer wall with a window."
+      },
+      {
+        "src": "/images/work-suite-3.webp",
+        "alt": "Bright dining area under a staircase with a glass chandelier",
+        "width": 1400,
+        "height": 933,
+        "caption": "Downstairs, the dining room was refreshed to match."
+      }
+    ],
+    "results": {
+      "headline": "Three cramped rooms became one quiet suite.",
+      "summary": "A simple change of plan made the bungalow feel new without moving out.",
+      "outcomes": [
+        "Bathroom now has natural light and cross-ventilation",
+        "Wardrobe space doubled",
+        "Family stayed at home throughout the build"
+      ]
+    },
+    "services": [
+      "full-home-interiors"
+    ]
+  }
+]

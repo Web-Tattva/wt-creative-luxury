@@ -1,14 +1,19 @@
 import type { MetadataRoute } from "next";
 
-import { getLegalPages, getServices, getSite } from "@/lib/data";
-import { STATIC_ROUTES } from "@/lib/routes";
+import { getJournalPosts, getLegalPages, getServices, getSite, getWork } from "@/lib/data";
+import { journalPath, servicePath, STATIC_ROUTES, workPath } from "@/lib/routes";
 import { absoluteUrl } from "@/lib/site-utils";
 
-// Required for output: "export" (metadata routes must be static).
 export const dynamic = "force-static";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [site, services, legalPages] = await Promise.all([getSite(), getServices(), getLegalPages()]);
+  const [site, services, work, posts, legalPages] = await Promise.all([
+    getSite(),
+    getServices(),
+    getWork(),
+    getJournalPosts(),
+    getLegalPages(),
+  ]);
   if (site.seo.noindex) return [];
 
   const lastModified = new Date();
@@ -19,11 +24,23 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly" as const,
       priority: path === "/" ? 1 : 0.8,
     })),
+    ...work.map((item) => ({
+      url: absoluteUrl(site, workPath(item.slug)),
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
     ...services.map((service) => ({
-      url: absoluteUrl(site, `/services/${service.slug}`),
+      url: absoluteUrl(site, servicePath(service.slug)),
       lastModified,
       changeFrequency: "monthly" as const,
       priority: 0.7,
+    })),
+    ...posts.map((post) => ({
+      url: absoluteUrl(site, journalPath(post.slug)),
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
     })),
     ...legalPages.map((page) => ({
       url: absoluteUrl(site, `/legal/${page.slug}`),

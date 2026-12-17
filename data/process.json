@@ -1,0 +1,30 @@
+[
+  {
+    "step": "01",
+    "icon": "message",
+    "title": "Listen",
+    "description": "A long, unhurried conversation at your home or our studio about how you live, cook, work and rest.",
+    "deliverable": "Written brief and fee proposal"
+  },
+  {
+    "step": "02",
+    "icon": "paintbrush",
+    "title": "Design",
+    "description": "Layouts, material boards and 3D views, refined together over two or three studio sessions.",
+    "deliverable": "Concept and detailed drawings"
+  },
+  {
+    "step": "03",
+    "icon": "hammer",
+    "title": "Build",
+    "description": "We manage contractors and craftspeople on site, with weekly walk-throughs and photo updates.",
+    "deliverable": "Weekly site reports"
+  },
+  {
+    "step": "04",
+    "icon": "sparkles",
+    "title": "Style",
+    "description": "Furniture, art, textiles and plants arrive and we style every room before you walk in.",
+    "deliverable": "Handover and care guide"
+  }
+]

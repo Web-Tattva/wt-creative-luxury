@@ -77,7 +77,7 @@
   h2,
   h3,
   h4 {
-    @apply font-heading tracking-tight text-balance;
+    @apply font-heading font-normal tracking-tight text-balance;
   }
   p {
     text-wrap: pretty;
@@ -85,6 +85,77 @@
   :focus-visible {
     @apply outline-2 outline-offset-2 outline-ring;
   }
+}
+
+/* <Reveal>: hidden only once JS runs (html.wt-js), revealed by RevealController. */
+@media (prefers-reduced-motion: no-preference) {
+  html.wt-js:not([data-lite="true"]) [data-reveal]:not([data-revealed]) {
+    opacity: 0;
+  }
+}
+
+/* Minimal Luxury: slow image hover (scale + soft dim lift), used by work/journal cards. */
+.wt-zoom {
+  transition: transform 1.6s var(--wt-easing), filter 1.2s var(--wt-easing);
+}
+.group:hover .wt-zoom,
+.group:focus-visible .wt-zoom {
+  transform: scale(1.045);
+}
+
+/* Hero: very slow "breathing" scale on the active slide (calm Ken Burns). */
+@keyframes wt-drift {
+  from {
+    transform: scale(1.06);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+html:not([data-lite="true"]) .wt-drift {
+  animation: wt-drift 14s var(--wt-easing) both;
+}
+
+/* Thin hairline link underline that draws in slowly. */
+.wt-underline {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 0.9s var(--wt-easing);
+}
+.wt-underline:hover,
+.wt-underline:focus-visible,
+.group:hover .wt-underline {
+  background-size: 100% 1px;
+}
+
+/* Slow CSS marquee (GPU-composited, pauses on hover, static in lite / reduced motion). */
+@keyframes wt-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.wt-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: wt-marquee 60s linear infinite;
+}
+
+.wt-marquee-group:hover .wt-marquee-track,
+.wt-marquee-group:focus-within .wt-marquee-track {
+  animation-play-state: paused;
+}
+
+html[data-lite="true"] .wt-marquee-track {
+  animation: none;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -102,9 +173,15 @@
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+  .wt-marquee-track {
+    animation: none !important;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 }
 
-/* Lenis smooth scroll (only active when the SmoothScrollProvider is enabled). */
+/* Lenis smooth scroll */
 html.lenis,
 html.lenis body {
   height: auto;

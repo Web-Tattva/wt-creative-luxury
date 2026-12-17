@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 import { CookieNotice } from "@/components/features/cookie-notice";
+import { CustomCursor } from "@/components/features/custom-cursor";
 import { DemoBadge } from "@/components/features/demo-badge";
 import { JsonLd } from "@/components/features/json-ld";
 import { MobileCallBar } from "@/components/features/mobile-call-bar";
@@ -10,6 +11,7 @@ import { WhatsAppButton } from "@/components/features/whatsapp-button";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
 import { MotionProvider } from "@/components/motion/motion-provider";
+import { RevealController } from "@/components/motion/reveal-controller";
 import { SmoothScrollProvider } from "@/components/motion/smooth-scroll-provider";
 import { ThemeScript } from "@/components/theme/theme-script";
 import { getLegalPages, getSite } from "@/lib/data";
@@ -27,20 +29,22 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
   const [site, legalPages] = await Promise.all([getSite(), getLegalPages()]);
-  const { ui, features } = site;
+  const { ui, features, theme } = site;
   const callBar = features.mobileCallBar;
   const privacyPage = legalPages.find((page) => page.key === "privacy");
   const waHref = whatsappHref(site);
 
   return (
-    // suppressHydrationWarning: ThemeScript may add the "dark" class before React hydrates.
-    <html lang={site.locale} className={fontVariables} suppressHydrationWarning>
+    <html
+      lang={site.locale}
+      className={fontVariables}
+      data-lite={features.lite ? "true" : undefined}
+      suppressHydrationWarning
+    >
       <head>
         <ThemeScript site={site} />
-        <style dangerouslySetInnerHTML={{ __html: tokensToCss() }} />
-        <noscript>
-          <style>{"[data-reveal]{opacity:1!important;transform:none!important}"}</style>
-        </noscript>
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('wt-js')" }} />
+        <style dangerouslySetInnerHTML={{ __html: tokensToCss(theme.colorPreset) }} />
       </head>
       <body
         className={cn(
@@ -61,6 +65,8 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
             {children}
           </main>
           <Footer site={site} legalPages={legalPages} />
+          <CustomCursor enabled={features.customCursor && !features.lite} />
+          <RevealController />
         </MotionProvider>
 
         {features.whatsappButton ? (

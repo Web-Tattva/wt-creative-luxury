@@ -1,0 +1,58 @@
+[
+  {
+    "name": "The Mehta Family",
+    "sector": "Private residence",
+    "city": "Pune",
+    "featured": true,
+    "sample": true
+  },
+  {
+    "name": "Haveli Sandhya Hotels",
+    "sector": "Heritage hospitality",
+    "city": "Bikaner",
+    "featured": true,
+    "sample": true
+  },
+  {
+    "name": "Deshpande & Rao",
+    "sector": "Law practice",
+    "city": "Pune",
+    "featured": true,
+    "sample": true
+  },
+  {
+    "name": "Saltwater Homestays",
+    "sector": "Coastal homestays",
+    "city": "Alibaug",
+    "featured": true,
+    "sample": true
+  },
+  {
+    "name": "Kaapi Collective",
+    "sector": "Specialty cafes",
+    "city": "Pune",
+    "featured": true,
+    "sample": true
+  },
+  {
+    "name": "Monsoon House",
+    "sector": "Boutique villa rentals",
+    "city": "Goa",
+    "featured": true,
+    "sample": true
+  },
+  {
+    "name": "The Iyer Family",
+    "sector": "Private residence",
+    "city": "Pune",
+    "featured": false,
+    "sample": true
+  },
+  {
+    "name": "Atelier Nine",
+    "sector": "Fashion studio",
+    "city": "Mumbai",
+    "featured": false,
+    "sample": true
+  }
+]

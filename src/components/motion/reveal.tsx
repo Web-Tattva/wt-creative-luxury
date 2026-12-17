@@ -1,40 +1,25 @@
-"use client";
-
-import { m, useReducedMotion } from "motion/react";
 import type { ReactNode } from "react";
-
-import { useMotionSettings } from "./motion-provider";
 
 type RevealProps = {
   children: ReactNode;
   className?: string;
-  /** Seconds. Use small steps (0.05-0.1) to stagger items in a grid. */
+  /** Stagger offset in seconds (e.g. index * 0.12 for a grid). */
   delay?: number;
-  /** Starting offset in px on the Y axis. */
-  y?: number;
 };
 
 /**
- * Fades content up when it scrolls into view.
- * Renders a plain <div> (no animation) in lite mode or with prefers-reduced-motion.
- * Do NOT wrap above-the-fold content (hero): it would delay Largest Contentful Paint.
+ * Minimal Luxury soft fade: marks content for <RevealController>, which fades it up
+ * 24px over 1.2s (Motion `animate`, WAAPI) the first time it enters the viewport.
+ * Server component, no JS of its own.
+ *
+ * - Content is only hidden once JS is running (html.wt-js), so it never vanishes without JS.
+ * - `features.lite` and prefers-reduced-motion: no hiding, no animation.
+ * - Do NOT wrap above-the-fold content (hero, page header) so LCP is never delayed.
  */
-export function Reveal({ children, className, delay = 0, y = 16 }: RevealProps) {
-  const { lite } = useMotionSettings();
-  const reduce = useReducedMotion();
-
-  if (lite || reduce) return <div className={className}>{children}</div>;
-
+export function Reveal({ children, className, delay = 0 }: RevealProps) {
   return (
-    <m.div
-      className={className}
-      data-reveal=""
-      initial={{ opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-      transition={{ duration: 0.5, delay, ease: [0.22, 1, 0.36, 1] }}
-    >
+    <div className={className} data-reveal="" data-reveal-delay={delay || undefined}>
       {children}
-    </m.div>
+    </div>
   );
 }

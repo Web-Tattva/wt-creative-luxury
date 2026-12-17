@@ -18,7 +18,7 @@ export function SiteLogo({ site, homeLabel, className, preload = false }: SiteLo
   return (
     <Link
       href="/"
-      className={cn("inline-flex items-center gap-2 rounded-md font-heading text-lg font-bold tracking-tight", className)}
+      className={cn("inline-flex min-h-10 shrink-0 items-center gap-2 font-heading text-2xl tracking-tight whitespace-nowrap", className)}
       aria-label={`${name} – ${homeLabel}`}
     >
       {logo ? (

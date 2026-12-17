@@ -2,81 +2,172 @@
   "url": "https://example.com",
   "locale": "en-IN",
   "business": {
-    "name": "Sample Business",
-    "legalName": "Sample Business Private Limited",
-    "tagline": "Reliable local service, done right.",
-    "description": "Sample Business is a trusted local service provider in Pune. We help families and businesses with friendly, on-time and fairly priced service.",
-    "category": "general",
-    "foundedYear": 2015,
-    "priceRange": "₹₹"
+    "name": "Ivory & Oak Studio",
+    "legalName": "Ivory & Oak Interiors LLP",
+    "tagline": "Quiet, considered interiors for homes and hospitality.",
+    "description": "Ivory & Oak Studio is an independent interior design practice in Koregaon Park, Pune. We design calm, material-led residences, kitchens, boutique hotels and workplaces across Maharashtra and Goa, from first sketch to final styling.",
+    "category": "interior-design",
+    "foundedYear": 2016,
+    "priceRange": "₹₹₹₹"
   },
   "contact": {
     "phone": "+91 98765 43210",
     "whatsapp": "919876543210",
-    "whatsappMessage": "Hi {name}, I found you on your website and would like to know more.",
+    "whatsappMessage": "Hi {name}, we would like to discuss an interior design project.",
     "email": "hello@example.com",
     "address": {
-      "street": "Office 101, Sample Plaza, FC Road",
-      "locality": "Shivajinagar",
+      "street": "2nd Floor, 14 North Main Road",
+      "locality": "Koregaon Park",
       "city": "Pune",
       "region": "Maharashtra",
-      "postalCode": "411005",
+      "postalCode": "411001",
       "country": "India",
       "countryCode": "IN"
     },
     "geo": {
-      "lat": 18.5308,
-      "lng": 73.8475
+      "lat": 18.5362,
+      "lng": 73.894
     },
     "hours": [
-      { "days": ["Mo", "Tu", "We", "Th", "Fr"], "opens": "09:30", "closes": "19:00" },
-      { "days": ["Sa"], "opens": "10:00", "closes": "16:00" }
+      {
+        "days": [
+          "Mo",
+          "Tu",
+          "We",
+          "Th",
+          "Fr"
+        ],
+        "opens": "10:30",
+        "closes": "19:00"
+      },
+      {
+        "days": [
+          "Sa"
+        ],
+        "opens": "11:00",
+        "closes": "16:00"
+      }
     ],
-    "hoursNote": "Closed on Sundays and public holidays."
+    "hoursNote": "Studio and material library visits by appointment. Closed Sundays."
   },
   "social": [
-    { "platform": "facebook", "url": "https://www.facebook.com/", "label": "Facebook" },
-    { "platform": "instagram", "url": "https://www.instagram.com/", "label": "Instagram" },
-    { "platform": "youtube", "url": "https://www.youtube.com/", "label": "YouTube" },
-    { "platform": "linkedin", "url": "https://www.linkedin.com/", "label": "LinkedIn" }
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/",
+      "label": "Instagram"
+    },
+    {
+      "platform": "pinterest",
+      "url": "https://www.pinterest.com/",
+      "label": "Pinterest"
+    },
+    {
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/",
+      "label": "LinkedIn"
+    },
+    {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/",
+      "label": "YouTube"
+    }
   ],
   "youtube": {
     "channelUrl": "https://www.youtube.com/",
     "featuredVideoId": "aqz-KE-bpKQ",
-    "featuredVideoTitle": "A short look at how we work"
+    "featuredVideoTitle": "Ivory & Oak Studio: A Year Of Quiet Rooms (sample film)"
   },
   "nav": {
     "main": [
-      { "label": "Home", "href": "/" },
-      { "label": "About", "href": "/about" },
-      { "label": "Services", "href": "/services" },
-      { "label": "Gallery", "href": "/gallery" },
-      { "label": "FAQ", "href": "/faq" },
-      { "label": "Contact", "href": "/contact" }
+      {
+        "label": "Work",
+        "href": "/work"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Studio",
+        "href": "/about"
+      },
+      {
+        "label": "Clients",
+        "href": "/clients"
+      },
+      {
+        "label": "Journal",
+        "href": "/journal"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
     ],
-    "cta": { "label": "Book a visit", "href": "/contact" }
+    "cta": {
+      "label": "Begin a project",
+      "href": "/start-a-project"
+    }
   },
   "footer": {
-    "about": "Friendly, reliable local service in Pune since 2015. Call or WhatsApp us any working day.",
+    "about": "An interior design studio in Koregaon Park, Pune. Residences, kitchens, hospitality and workplaces, designed slowly and built carefully.",
     "columns": [
       {
-        "title": "Explore",
+        "title": "Studio",
         "links": [
-          { "label": "About us", "href": "/about" },
-          { "label": "Services", "href": "/services" },
-          { "label": "Gallery", "href": "/gallery" },
-          { "label": "FAQ", "href": "/faq" },
-          { "label": "Contact", "href": "/contact" }
+          {
+            "label": "Selected Work",
+            "href": "/work"
+          },
+          {
+            "label": "Services",
+            "href": "/services"
+          },
+          {
+            "label": "Studio & Team",
+            "href": "/about"
+          },
+          {
+            "label": "Clients",
+            "href": "/clients"
+          }
+        ]
+      },
+      {
+        "title": "Read",
+        "links": [
+          {
+            "label": "Testimonials",
+            "href": "/testimonials"
+          },
+          {
+            "label": "Journal",
+            "href": "/journal"
+          },
+          {
+            "label": "FAQ",
+            "href": "/faq"
+          },
+          {
+            "label": "Begin a Project",
+            "href": "/start-a-project"
+          }
         ]
       }
     ],
     "copyright": "© {year} {name}. All rights reserved."
   },
   "seo": {
-    "titleTemplate": "%s | Sample Business",
-    "defaultTitle": "Sample Business | Reliable local service in Pune",
-    "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit.",
-    "keywords": ["local service Pune", "Sample Business", "Pune"],
+    "titleTemplate": "%s | Ivory & Oak Studio",
+    "defaultTitle": "Ivory & Oak Studio | Interior Designers in Pune",
+    "description": "Calm, material-led interior design for homes, modular kitchens, boutique hotels and workplaces. Koregaon Park, Pune. Fees in INR, turnkey or design-only.",
+    "keywords": [
+      "interior designers Pune",
+      "luxury interior design India",
+      "home interiors Koregaon Park",
+      "modular kitchen designer Pune",
+      "boutique hotel interior design"
+    ],
     "noindex": true
   },
   "compliance": {
@@ -84,197 +175,454 @@
     "legalPages": {
       "privacy": true,
       "terms": true,
-      "refund": true,
+      "refund": false,
       "shipping": false
     },
-    "legalLastUpdated": "2026-12-01",
-    "jurisdiction": "Pune, Maharashtra"
+    "legalLastUpdated": "2026-01-15",
+    "jurisdiction": "Pune, Maharashtra, India",
+    "grievanceOfficer": {
+      "name": "Compliance Desk",
+      "email": "hello@example.com"
+    }
   },
   "features": {
     "lite": false,
-    "smoothScroll": false,
+    "smoothScroll": true,
     "whatsappButton": true,
-    "mobileCallBar": true,
-    "themeToggle": true
+    "mobileCallBar": false,
+    "themeToggle": true,
+    "customCursor": true
   },
   "theme": {
-    "defaultMode": "light"
+    "defaultMode": "light",
+    "colorPreset": "sandstone"
   },
   "demoBadge": {
     "enabled": true,
-    "label": "Demo website by Web Tattva",
+    "label": "Demo Template · Ivory & Oak Studio",
     "href": "https://webtattva.com"
   },
   "forms": {
     "endpoint": ""
   },
+  "blocks": {
+    "marquee": {
+      "items": [
+        "Residences",
+        "Modular Kitchens",
+        "Boutique Hospitality",
+        "Workplaces",
+        "Bespoke Furniture",
+        "Lighting Design",
+        "Art & Styling"
+      ]
+    },
+    "work": {
+      "eyebrow": "Selected Work",
+      "title": "Rooms that feel like a long exhale",
+      "subtitle": "Homes, kitchens, hotels and offices across Pune, Mumbai, Alibaug and Goa. Each one built around light, material and the way people actually live."
+    },
+    "services": {
+      "eyebrow": "Services",
+      "title": "From the first sketch to the last cushion",
+      "subtitle": "Design-only, design-and-build, or a single room. Every engagement is scoped in writing with fees in INR."
+    },
+    "process": {
+      "eyebrow": "Our Process",
+      "title": "Four unhurried stages",
+      "subtitle": "A clear rhythm that keeps decisions calm, budgets honest and sites on schedule."
+    },
+    "stats": {
+      "eyebrow": "In Numbers",
+      "title": "A decade of quiet rooms",
+      "subtitle": "Sample figures for this demo studio."
+    },
+    "clients": {
+      "eyebrow": "Clients",
+      "title": "Families, hoteliers and founders who trusted us",
+      "subtitle": "A sample roster of private and commercial clients across Maharashtra and Goa."
+    },
+    "testimonials": {
+      "eyebrow": "Kind Words",
+      "title": "What living with our work feels like",
+      "subtitle": "Sample notes from homeowners and hospitality clients."
+    },
+    "journal": {
+      "eyebrow": "Journal",
+      "title": "Notes on material, light and living well",
+      "subtitle": "Field notes and guides from our Koregaon Park studio."
+    },
+    "faq": {
+      "eyebrow": "Questions",
+      "title": "Before we begin",
+      "subtitle": "Fees, timelines, site supervision and what happens after handover."
+    },
+    "team": {
+      "eyebrow": "The Studio",
+      "title": "The people behind the drawings",
+      "subtitle": "A small senior team. The designer you meet is the designer who draws your home."
+    },
+    "cta": {
+      "eyebrow": "Now booking for spring 2027",
+      "title": "Let us design something quietly extraordinary",
+      "subtitle": "Share a few details about your space. We reply within two working days with next steps and an indicative fee range in INR.",
+      "primary": {
+        "label": "Begin a project",
+        "href": "/start-a-project"
+      },
+      "secondary": {
+        "label": "View selected work",
+        "href": "/work"
+      }
+    }
+  },
   "pages": {
     "home": {
       "seo": {
-        "title": "Reliable local service in Pune",
-        "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit."
+        "title": "Ivory & Oak Studio | Interior Designers in Pune",
+        "description": "Calm, material-led interior design for homes, kitchens, boutique hotels and workplaces in Pune, Mumbai and Goa."
       },
+      "sections": [
+        "hero",
+        "marquee",
+        "work",
+        "showreel",
+        "services",
+        "stats",
+        "process",
+        "clients",
+        "testimonials",
+        "journal",
+        "faq",
+        "cta"
+      ],
       "hero": {
-        "eyebrow": "Serving Pune since 2015",
-        "title": "Reliable local service, done right the first time",
-        "subtitle": "Friendly experts, honest prices and on-time visits. Tell us what you need and we will take it from there.",
-        "primaryCta": { "label": "Book a visit", "href": "/contact" },
-        "secondaryCta": { "label": "Our services", "href": "/services" },
-        "highlights": ["Same-week appointments", "Transparent pricing", "Trained, verified staff"],
-        "image": {
-          "src": "/images/placeholder-hero.webp",
-          "alt": "Illustration of our team at work",
-          "width": 1200,
-          "height": 900
-        }
+        "eyebrow": "Interior Design Studio · Pune",
+        "title": "Calm, considered rooms built to be lived in slowly.",
+        "subtitle": "We design residences, kitchens and boutique hospitality spaces with natural light, honest materials and nothing extra.",
+        "primaryCta": {
+          "label": "View selected work",
+          "href": "/work"
+        },
+        "secondaryCta": {
+          "label": "Begin a project",
+          "href": "/start-a-project"
+        },
+        "slides": [
+          {
+            "src": "/images/hero-1.webp",
+            "alt": "Soft white living room with linen sofas and sheer curtains filtering daylight",
+            "width": 1600,
+            "height": 1000,
+            "caption": "Prabhat Road Apartment, Pune"
+          },
+          {
+            "src": "/images/hero-2.webp",
+            "alt": "Warm Indian living room with fluted wood panelling, cove lighting and a cream sofa",
+            "width": 1600,
+            "height": 1000,
+            "caption": "Kalyani Nagar Residence, Pune"
+          },
+          {
+            "src": "/images/hero-3.webp",
+            "alt": "Grey sectional sofa with ochre cushions and a stone-topped coffee table",
+            "width": 1600,
+            "height": 1000,
+            "caption": "Baner Family Home, Pune"
+          }
+        ],
+        "slideSeconds": 7,
+        "showreel": {
+          "eyebrow": "Studio Film",
+          "title": "A year of quiet rooms",
+          "duration": "02:10",
+          "caption": "Walk through four recent homes and a heritage hotel, from bare shell to final styling.",
+          "poster": {
+            "src": "/images/work-hotel-2.webp",
+            "alt": "Heritage hotel lobby with sandstone arches, patterned floor and brass chandeliers",
+            "width": 1400,
+            "height": 933
+          }
+        },
+        "highlights": [
+          "Design fees from ₹2,800 / sq ft",
+          "Pune · Mumbai · Goa",
+          "Design-only or turnkey"
+        ]
+      }
+    },
+    "work": {
+      "seo": {
+        "title": "Selected Work",
+        "description": "Interior design portfolio: residences, modular kitchens, boutique hotels and workplaces across Pune, Mumbai, Alibaug and Goa."
       },
-      "services": {
-        "eyebrow": "What we do",
-        "title": "Services built around you",
-        "subtitle": "Pick a service to see what is included, or message us for something custom."
+      "header": {
+        "eyebrow": "Portfolio",
+        "title": "Selected Work",
+        "subtitle": "Filter by project type to see the brief, the process and the finished rooms."
       },
-      "stats": {
-        "title": "Trusted by our neighbours"
+      "sections": [
+        "workGrid",
+        "clients",
+        "cta"
+      ]
+    },
+    "caseStudy": {
+      "sections": [
+        "caseHero",
+        "caseBrief",
+        "caseProcess",
+        "caseGallery",
+        "caseResults",
+        "cta"
+      ],
+      "briefTitle": "The Brief",
+      "challengeLabel": "The Challenge",
+      "approachLabel": "Our Approach",
+      "deliverablesLabel": "Scope",
+      "processTitle": "How It Came Together",
+      "galleryTitle": "The Rooms",
+      "resultsTitle": "The Outcome"
+    },
+    "services": {
+      "seo": {
+        "title": "Interior Design Services",
+        "description": "Full-home interiors, modular kitchens, hospitality design, workplaces, bespoke furniture and styling. Fees in INR."
       },
-      "testimonials": {
-        "eyebrow": "Reviews",
-        "title": "What our customers say"
+      "header": {
+        "eyebrow": "Services",
+        "title": "How we can help",
+        "subtitle": "Choose a full design-and-build engagement or bring us in for a single room, a kitchen or the final styling."
       },
-      "video": {
-        "eyebrow": "Watch",
-        "title": "See how we work",
-        "subtitle": "A two-minute look behind the scenes."
-      },
-      "faq": {
-        "eyebrow": "FAQ",
-        "title": "Questions, answered"
-      },
-      "cta": {
-        "title": "Ready when you are",
-        "subtitle": "Call, WhatsApp or send a message. We usually reply within an hour on working days.",
-        "primary": { "label": "Contact us", "href": "/contact" },
-        "secondary": { "label": "View services", "href": "/services" }
+      "sections": [
+        "services",
+        "process",
+        "faq",
+        "cta"
+      ],
+      "detail": {
+        "sections": [
+          "serviceDetail",
+          "work",
+          "testimonials",
+          "faq",
+          "cta"
+        ],
+        "featuresTitle": "What is included",
+        "priceTitle": "Indicative fee",
+        "priceNote": "Excludes GST (18%), civil work, furniture and materials, which are billed at cost with our margin shown openly.",
+        "ctaTitle": "Talk to a designer"
       }
     },
     "about": {
       "seo": {
-        "title": "About us",
-        "description": "Meet the team behind Sample Business and learn how we work."
+        "title": "Studio & Team",
+        "description": "Meet the designers behind Ivory & Oak Studio, an interior design practice in Koregaon Park, Pune since 2016."
       },
       "header": {
-        "title": "About Sample Business",
-        "subtitle": "A small, local team that cares about doing the job properly."
+        "eyebrow": "The Studio",
+        "title": "Quiet design, carefully built",
+        "subtitle": "Founded in Koregaon Park in 2016, we are a small studio of architects, interior designers and site supervisors."
       },
+      "sections": [
+        "story",
+        "values",
+        "stats",
+        "team",
+        "cta"
+      ],
       "story": {
-        "title": "Our story",
+        "eyebrow": "Our Story",
+        "title": "We design the rooms you stop noticing, because they simply work",
         "paragraphs": [
-          "We started in 2015 with one simple promise: turn up on time, explain things clearly and charge a fair price.",
-          "Today our team serves hundreds of homes and businesses across Pune, and most of our new customers come from word of mouth."
+          "Ivory & Oak began in a converted bungalow garage with two architects, a drawing table and a stack of material samples. A decade later the studio is bigger, but the habit is the same: we start with how a family moves through a day, and only then choose a single tile.",
+          "We favour natural light, lime plaster, solid wood, handwoven textiles and stone from Indian quarries. We work with a small circle of trusted carpenters and craftspeople, and we stay on site until the last cushion is placed."
         ],
         "image": {
-          "src": "/images/placeholder-about.webp",
-          "alt": "Our team in the office",
+          "src": "/images/about-studio.webp",
+          "alt": "Designers comparing colour swatches and material samples on a studio table",
           "width": 1200,
-          "height": 900
+          "height": 1500
         }
       },
       "values": {
-        "eyebrow": "How we work",
-        "title": "What you can expect",
+        "eyebrow": "Principles",
+        "title": "What guides every project",
         "items": [
-          { "icon": "clock", "title": "On time", "description": "We confirm a time slot and keep it." },
-          { "icon": "shield-check", "title": "Honest pricing", "description": "Clear quotes before any work starts." },
-          { "icon": "smile", "title": "Friendly team", "description": "Trained, verified and polite staff." }
+          {
+            "icon": "sun",
+            "title": "Light first",
+            "description": "We plan rooms around daylight and evening light before we think about furniture."
+          },
+          {
+            "icon": "leaf",
+            "title": "Honest materials",
+            "description": "Stone, timber, lime and cotton that age gracefully and can be repaired, not replaced."
+          },
+          {
+            "icon": "hand-heart",
+            "title": "Made by hand",
+            "description": "A trusted circle of Pune carpenters, weavers and metalworkers build our bespoke pieces."
+          },
+          {
+            "icon": "scale",
+            "title": "Open budgets",
+            "description": "Every quotation lists material, labour and our fee separately. No hidden margins."
+          }
         ]
-      },
-      "team": {
-        "eyebrow": "Team",
-        "title": "The people you will meet"
-      },
-      "stats": {
-        "title": "In numbers"
       }
     },
-    "services": {
+    "clients": {
       "seo": {
-        "title": "Services",
-        "description": "Explore the services offered by Sample Business in Pune."
+        "title": "Clients",
+        "description": "A sample roster of private homeowners, hoteliers and companies we have designed for across Maharashtra and Goa."
       },
       "header": {
-        "title": "Our services",
-        "subtitle": "Everything we offer, with clear pricing and no surprises."
+        "eyebrow": "Clients",
+        "title": "Who we design for",
+        "subtitle": "Families, hoteliers, restaurateurs and founders across Pune, Mumbai, Alibaug and Goa."
       },
-      "detail": {
-        "featuresTitle": "What is included",
-        "ctaTitle": "Interested in this service?",
-        "ctaSubtitle": "Call or WhatsApp us and we will help you book a convenient slot."
+      "sections": [
+        "clientWall",
+        "testimonials",
+        "cta"
+      ],
+      "wallTitle": "Selected clients",
+      "wallSubtitle": "Sample private and commercial clients."
+    },
+    "testimonials": {
+      "seo": {
+        "title": "Testimonials",
+        "description": "Sample reviews from homeowners and hospitality clients of Ivory & Oak Studio."
+      },
+      "header": {
+        "eyebrow": "Testimonials",
+        "title": "Kind words",
+        "subtitle": "Sample notes from families and hoteliers we have designed for."
+      },
+      "sections": [
+        "reviewSummary",
+        "reviewList",
+        "cta"
+      ]
+    },
+    "journal": {
+      "seo": {
+        "title": "Journal",
+        "description": "Guides on materials, lighting, layouts and living well from an interior design studio in Pune."
+      },
+      "header": {
+        "eyebrow": "Journal",
+        "title": "Notes from the studio",
+        "subtitle": "Material guides, lighting notes and planning advice for Indian homes."
+      },
+      "sections": [
+        "journalGrid",
+        "cta"
+      ],
+      "article": {
+        "sections": [
+          "articleBody",
+          "relatedArticles",
+          "cta"
+        ]
       }
     },
-    "gallery": {
+    "startProject": {
       "seo": {
-        "title": "Gallery",
-        "description": "Photos of our recent work and our workplace."
+        "title": "Begin a Project",
+        "description": "Tell Ivory & Oak Studio about your home, kitchen or hospitality project. Replies within two working days."
       },
       "header": {
-        "title": "Gallery",
-        "subtitle": "A look at our recent work."
+        "eyebrow": "Begin a Project",
+        "title": "Tell us about your space",
+        "subtitle": "A few details help us understand the scale, the timeline and the feeling you want the rooms to have."
+      },
+      "sections": [
+        "projectBrief",
+        "faq"
+      ],
+      "form": {
+        "eyebrow": "Project Brief",
+        "title": "Your project",
+        "subtitle": "Choose what you need, an indicative budget in INR and when you would like to move in."
       }
     },
     "faq": {
       "seo": {
-        "title": "Frequently asked questions",
-        "description": "Answers to common questions about our services, pricing and bookings."
+        "title": "Frequently Asked Questions",
+        "description": "Answers on interior design fees in INR, timelines, site supervision, vastu and after-handover care."
       },
       "header": {
+        "eyebrow": "FAQ",
         "title": "Frequently asked questions",
-        "subtitle": "Cannot find your answer? Call or WhatsApp us."
-      }
+        "subtitle": "Clear answers on fees, timelines and how we work on site."
+      },
+      "sections": [
+        "faqList",
+        "cta"
+      ]
     },
     "contact": {
       "seo": {
-        "title": "Contact us",
-        "description": "Call, WhatsApp, email or visit Sample Business in Pune."
+        "title": "Contact",
+        "description": "Visit our Koregaon Park, Pune studio and material library, or reach us by phone, WhatsApp or email."
       },
       "header": {
-        "title": "Contact us",
-        "subtitle": "We usually reply within an hour on working days."
+        "eyebrow": "Contact",
+        "title": "Visit the studio",
+        "subtitle": "Our material library is open by appointment. Or send a note and we will reply within two working days."
       },
+      "sections": [
+        "contactMain",
+        "map"
+      ],
       "form": {
-        "title": "Send us a message",
-        "subtitle": "Share a few details and we will get back to you."
+        "eyebrow": "Write to Us",
+        "title": "Send a message",
+        "subtitle": "For quick questions, press or collaborations."
       },
       "info": {
-        "title": "Reach us directly"
+        "title": "The studio",
+        "subtitle": "Koregaon Park, Pune"
       },
       "map": {
-        "title": "Find us"
+        "eyebrow": "Location",
+        "title": "Find us on North Main Road"
       }
     }
   },
   "ui": {
-    "skipToContent": "Skip to main content",
+    "skipToContent": "Skip to content",
     "home": "Home",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "close": "Close",
     "breadcrumb": "Breadcrumb",
-    "menuTitle": "Menu",
-    "toggleTheme": "Toggle dark mode",
-    "callNow": "Call now",
+    "menuTitle": "Navigation",
+    "toggleTheme": "Toggle colour theme",
+    "callNow": "Call the studio",
     "whatsapp": "WhatsApp",
-    "whatsappAria": "Chat with us on WhatsApp",
+    "whatsappAria": "Chat on WhatsApp",
     "email": "Email us",
     "getDirections": "Get directions",
-    "learnMore": "Learn more",
+    "learnMore": "Discover",
     "viewAll": "View all",
     "backToServices": "All services",
+    "backToWork": "All work",
+    "backToJournal": "All articles",
     "sampleBadge": "Sample",
-    "externalLinkSuffix": "(opens in a new tab)",
+    "externalLinkSuffix": "(opens in new tab)",
+    "cursorLabels": {
+      "view": "View",
+      "play": "Play",
+      "read": "Read"
+    },
     "contactInfo": {
       "phone": "Phone",
       "email": "Email",
-      "address": "Address",
-      "hours": "Opening hours",
+      "address": "Studio",
+      "hours": "Hours",
       "closed": "Closed"
     },
     "days": {
@@ -287,54 +635,133 @@
       "Su": "Sunday"
     },
     "map": {
-      "load": "Show map",
-      "note": "The map is loaded from Google Maps only when you click.",
-      "iframeTitle": "Map showing our location"
+      "load": "Load interactive map",
+      "note": "The map loads from Google only when you click, to keep this page light.",
+      "iframeTitle": "Map to Ivory & Oak Studio, Koregaon Park, Pune"
     },
     "video": {
-      "play": "Play video"
+      "play": "Play film",
+      "close": "Close film",
+      "durationLabel": "Runtime"
+    },
+    "lightbox": {
+      "openImage": "View larger",
+      "previous": "Previous",
+      "next": "Next",
+      "close": "Close",
+      "counterTemplate": "{current} / {total}"
     },
     "cookie": {
-      "message": "We use only essential cookies and local storage to run this site. Embedded maps and videos load only when you click them.",
-      "accept": "OK",
-      "decline": "Dismiss",
-      "policyLink": "Privacy policy"
+      "message": "We use a few cookies to remember your preferences. Read our",
+      "accept": "Accept",
+      "decline": "Decline",
+      "policyLink": "Privacy Policy"
+    },
+    "work": {
+      "allCategories": "All projects",
+      "viewCaseStudy": "View project",
+      "emptyState": "No projects in this category yet.",
+      "clientLabel": "Client",
+      "yearLabel": "Year",
+      "deliverablesLabel": "Scope",
+      "nextCaseStudy": "Next project"
+    },
+    "journal": {
+      "allCategories": "All topics",
+      "readArticle": "Read article",
+      "publishedLabel": "Published",
+      "byLabel": "By",
+      "relatedTitle": "More from the journal"
+    },
+    "reviews": {
+      "average": "Average rating",
+      "basedOn": "Based on {count} sample client reviews",
+      "starRow": "{rating} out of 5 stars",
+      "service": "Project"
     },
     "form": {
       "labels": {
         "name": "Your name",
-        "phone": "Phone number",
+        "phone": "Phone / WhatsApp",
         "email": "Email",
-        "service": "Service",
-        "message": "How can we help?",
-        "consent": "I agree to be contacted about my enquiry and accept the privacy policy."
+        "service": "Interested in",
+        "message": "Message",
+        "consent": "I agree to the privacy policy and consent to be contacted regarding my inquiry."
       },
       "placeholders": {
-        "name": "Full name",
+        "name": "Aditi Kulkarni",
         "phone": "+91 98765 43210",
-        "email": "you@example.com",
-        "message": "Tell us a little about what you need"
+        "email": "aditi@example.com",
+        "message": "Tell us a little about your space and what you have in mind..."
       },
-      "optional": "optional",
-      "selectService": "Not sure yet",
+      "optional": "Optional",
+      "selectService": "Select a service",
       "submit": "Send message",
-      "submitting": "Sending…",
-      "successTitle": "Thank you!",
-      "successMessage": "Your message has been received. We will get back to you shortly.",
-      "errorMessage": "Something went wrong. Please try again, or call or WhatsApp us.",
+      "submitting": "Sending...",
+      "successTitle": "Message received",
+      "successMessage": "Thank you. A designer from our Pune studio will reply within two working days.",
+      "errorMessage": "Something went wrong. Please email hello@example.com directly.",
       "errors": {
         "required": "This field is required.",
-        "invalidEmail": "Please enter a valid email address.",
-        "invalidPhone": "Please enter a valid phone number.",
-        "tooShort": "This is too short.",
-        "tooLong": "This is too long.",
-        "consent": "Please accept to continue."
+        "invalidEmail": "Enter a valid email address.",
+        "invalidPhone": "Enter a valid phone number.",
+        "tooShort": "Please add a little more detail.",
+        "tooLong": "Please keep this shorter.",
+        "consent": "Please accept the privacy policy to continue."
       }
     },
+    "brief": {
+      "labels": {
+        "services": "What do you need?",
+        "budget": "Indicative interiors budget (INR)",
+        "timeline": "When would you like to move in?",
+        "company": "Project name or address",
+        "website": "Property type and size (e.g. 3 BHK, 1,850 sq ft)",
+        "name": "Your name",
+        "email": "Email",
+        "phone": "Phone / WhatsApp",
+        "summary": "Tell us about the space and how you want it to feel",
+        "consent": "I agree to the privacy policy and consent to be contacted about my project."
+      },
+      "placeholders": {
+        "company": "Kalyani Nagar apartment",
+        "website": "4 BHK, 2,400 sq ft, possession in March",
+        "name": "Aditi Kulkarni",
+        "email": "aditi@example.com",
+        "phone": "+91 98765 43210",
+        "summary": "We have just taken possession of a bare-shell apartment. We love natural wood and lots of light, and need a home office and a proper pooja corner..."
+      },
+      "budgets": [
+        "₹15 – 30 lakh",
+        "₹30 – 60 lakh",
+        "₹60 lakh – 1.2 crore",
+        "₹1.2 crore +"
+      ],
+      "timelines": [
+        "Within 3 months",
+        "3 – 6 months",
+        "6 – 12 months",
+        "Still exploring"
+      ],
+      "submit": "Send project brief",
+      "submitting": "Sending...",
+      "successTitle": "Thank you",
+      "successMessage": "A senior designer will read your brief and reply within two working days to arrange a studio visit or site walk.",
+      "referenceLabel": "Your reference",
+      "startOver": "Send another brief",
+      "asideTitle": "What happens next",
+      "asideSubtitle": "A calm, clear start.",
+      "asidePoints": [
+        "A senior designer reads every brief personally",
+        "A studio visit or site walk-through, free of charge",
+        "A written scope, timeline and fee proposal in INR",
+        "Concept presentation within three weeks of sign-off"
+      ]
+    },
     "footer": {
-      "contact": "Contact",
+      "contact": "Studio",
       "legal": "Legal",
-      "followUs": "Follow us",
+      "followUs": "Follow",
       "gstin": "GSTIN"
     },
     "legal": {
@@ -342,9 +769,15 @@
     },
     "notFound": {
       "code": "404",
-      "title": "Page not found",
-      "message": "The page you are looking for does not exist or has moved.",
-      "cta": "Back to home"
+      "title": "This room is empty",
+      "message": "The page you were looking for has moved or no longer exists.",
+      "cta": "Return home"
+    },
+    "slideshow": {
+      "label": "Featured interiors",
+      "pause": "Pause slideshow",
+      "play": "Play slideshow",
+      "counterTemplate": "{current} / {total}"
     }
   }
 }

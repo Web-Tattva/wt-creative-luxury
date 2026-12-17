@@ -35,3 +35,5 @@ export function Image({ image, noPlaceholder, ...props }: ImageProps) {
     />
   );
 }
+
+export const SmartImage = Image;

@@ -28,7 +28,7 @@ export function NavLinks({ links, className, linkClassName, externalLabel, onNav
         const active =
           internal && (target === "/" ? pathname === "/" : pathname === target || pathname.startsWith(`${target}/`));
         const classes = cn(
-          "rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground",
+          "inline-flex min-h-10 items-center px-3 text-xs tracking-[0.2em] text-muted-foreground uppercase transition-colors duration-700 hover:text-foreground",
           active && "text-foreground",
           linkClassName,
         );

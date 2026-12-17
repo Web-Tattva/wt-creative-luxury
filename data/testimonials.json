@@ -1,5 +1,67 @@
 [
-  { "name": "Priya S.", "location": "Kothrud", "quote": "On time, polite and the price was exactly what they quoted. Highly recommended.", "rating": 5, "sample": true },
-  { "name": "Amit K.", "location": "Baner", "quote": "Booked on WhatsApp in the morning and the job was done the same afternoon.", "rating": 5, "sample": true },
-  { "name": "Sneha R.", "location": "Viman Nagar", "quote": "Clear explanations and great follow-up. We have signed up for the annual plan.", "rating": 4, "sample": true }
+  {
+    "name": "Ritika Mehta",
+    "role": "Homeowner",
+    "company": "Kalyani Nagar, Pune",
+    "quote": "Nandini and her team listened more than they talked. Our apartment is full of light now and somehow feels bigger, calmer and completely ours.",
+    "rating": 5,
+    "service": "full-home-interiors",
+    "work": "kalyani-nagar-residence",
+    "date": "2026-03",
+    "sample": true
+  },
+  {
+    "name": "Arjun Singh Rathore",
+    "role": "Managing Director",
+    "company": "Haveli Sandhya Hotels",
+    "quote": "They treated our family haveli with real respect. Guests notice the restored ceilings first, and then they notice how well they slept.",
+    "rating": 5,
+    "service": "hospitality-design",
+    "work": "bikaner-heritage-hotel",
+    "date": "2025-11",
+    "sample": true
+  },
+  {
+    "name": "Lakshmi Iyer",
+    "role": "Homeowner",
+    "company": "Baner, Pune",
+    "quote": "I cook every day and was worried a beautiful kitchen would not be practical. It is both. The hidden wet kitchen was a brilliant idea.",
+    "rating": 5,
+    "service": "modular-kitchens",
+    "work": "baner-penthouse-kitchen",
+    "date": "2026-02",
+    "sample": true
+  },
+  {
+    "name": "Aditya Deshpande",
+    "role": "Senior Partner",
+    "company": "Deshpande & Rao Advocates",
+    "quote": "Quiet rooms, good light and not a single day of lost practice during the fit-out. Clients now stay for tea after meetings.",
+    "rating": 5,
+    "service": "workplace-design",
+    "work": "law-chambers-workplace",
+    "date": "2024-09",
+    "sample": true
+  },
+  {
+    "name": "Sunita Joshi",
+    "role": "Homeowner",
+    "company": "Aundh, Pune",
+    "quote": "We stayed at home through the whole build and the site was always clean. The new bathroom with a window is my favourite room in the house.",
+    "rating": 4,
+    "service": "full-home-interiors",
+    "work": "aundh-bungalow-suite",
+    "date": "2024-12",
+    "sample": true
+  },
+  {
+    "name": "Farah Contractor",
+    "role": "Founder",
+    "company": "Monsoon House, Goa",
+    "quote": "Meera styled three of our villas in a week. Every piece had a story and every guest asks where the cushions are from.",
+    "rating": 5,
+    "service": "styling-and-art",
+    "date": "2025-06",
+    "sample": true
+  }
 ]

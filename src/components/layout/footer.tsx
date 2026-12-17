@@ -16,7 +16,10 @@ export function Footer({ site, legalPages }: FooterProps) {
 
   return (
     <footer className="border-t bg-surface">
-      <Container className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
+      <Container className="pt-section-sm">
+        <p className="max-w-3xl font-heading text-4xl leading-tight md:text-6xl">{site.business.tagline}</p>
+      </Container>
+      <Container className="grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-4">
         <div className="flex flex-col gap-4">
           <SiteLogo site={site} homeLabel={ui.home} />
           <p className="text-sm text-muted-foreground">{footer.about}</p>
@@ -30,7 +33,7 @@ export function Footer({ site, legalPages }: FooterProps) {
                       href={item.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex size-10 items-center justify-center rounded-full border bg-background text-muted-foreground transition-colors hover:text-foreground"
+                      className="inline-flex size-10 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-700 hover:text-foreground"
                       aria-label={`${item.label} ${ui.externalLinkSuffix}`}
                     >
                       <BrandIcon name={item.platform} className="size-4" />
@@ -44,7 +47,7 @@ export function Footer({ site, legalPages }: FooterProps) {
 
         {footer.columns.map((column) => (
           <nav key={column.title} aria-label={column.title}>
-            <h2 className="mb-4 text-sm font-semibold">{column.title}</h2>
+            <h2 className="mb-5 text-xs tracking-[0.22em] uppercase">{column.title}</h2>
             <ul className="grid gap-2">
               {column.links.map((link) => (
                 <li key={`${link.href}-${link.label}`}>
@@ -58,7 +61,7 @@ export function Footer({ site, legalPages }: FooterProps) {
         ))}
 
         <div>
-          <h2 className="mb-4 text-sm font-semibold">{ui.footer.contact}</h2>
+          <h2 className="mb-5 text-xs tracking-[0.22em] uppercase">{ui.footer.contact}</h2>
           <ul className="grid gap-3 text-sm">
             <li>
               <a href={telHref(contact.phone)} className={`${linkClass} inline-flex gap-2`}>
@@ -81,7 +84,7 @@ export function Footer({ site, legalPages }: FooterProps) {
 
         {legalPages.length > 0 ? (
           <nav aria-label={ui.footer.legal}>
-            <h2 className="mb-4 text-sm font-semibold">{ui.footer.legal}</h2>
+            <h2 className="mb-5 text-xs tracking-[0.22em] uppercase">{ui.footer.legal}</h2>
             <ul className="grid gap-2">
               {legalPages.map((page) => (
                 <li key={page.slug}>

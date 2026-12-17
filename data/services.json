@@ -1,59 +1,114 @@
 [
   {
-    "slug": "consultation",
-    "title": "Consultation",
-    "summary": "A one-to-one session to understand your needs and recommend the right next step.",
+    "slug": "full-home-interiors",
+    "title": "Full-Home Interiors",
+    "summary": "Complete design and build for apartments, villas and bungalows, from layout and civil work to the final styling.",
     "description": [
-      "Every engagement starts with a clear conversation. We listen, ask the right questions and explain your options in plain language.",
-      "You leave with a written summary and a transparent quote, with no obligation to continue."
+      "Our most complete service. We plan the layout, design every room, draw all joinery and lighting, manage the contractors and stay on site until you move in.",
+      "You get one point of contact, a clear schedule and an open budget that lists material, labour and our fee separately."
     ],
-    "icon": "message",
-    "features": ["30–45 minute session", "Written summary", "Transparent quote"],
-    "price": "From ₹499",
+    "icon": "house",
+    "features": [
+      "Space planning and civil drawings",
+      "3D visualisation of key rooms",
+      "Joinery, lighting and electrical design",
+      "Site supervision and quality checks",
+      "Furniture, art and styling"
+    ],
+    "price": "From ₹2,800 / sq ft",
     "featured": true
   },
   {
-    "slug": "standard-service",
-    "title": "Standard service",
-    "summary": "Our most popular service, delivered by trained staff with quality checks at every step.",
+    "slug": "modular-kitchens",
+    "title": "Modular Kitchens",
+    "summary": "Kitchens designed for real Indian cooking: wet and dry zones, smart storage and surfaces that age well.",
     "description": [
-      "Our standard service covers everything most customers need, delivered on schedule by a trained team.",
-      "We follow a simple checklist and share an update when the job is done."
+      "We begin by understanding how you cook, what you cook and who cooks. Then we plan every drawer around your vessels and appliances.",
+      "Modules are factory-made for precision and installed in days, not weeks."
     ],
-    "icon": "wrench",
-    "image": {
-      "src": "/images/placeholder-service.webp",
-      "alt": "Team member at work",
-      "width": 1200,
-      "height": 800
-    },
-    "features": ["Trained, verified staff", "Quality checklist", "Completion report"],
-    "price": "From ₹1,499",
+    "icon": "utensils",
+    "features": [
+      "Cooking audit and storage plan",
+      "Appliance and ventilation planning",
+      "Shutter, stone and hardware selection",
+      "Factory-made modules",
+      "Installation and commissioning"
+    ],
+    "price": "From ₹6,50,000",
     "featured": true
   },
   {
-    "slug": "premium-care",
-    "title": "Premium care",
-    "summary": "Priority scheduling and extended support for customers who want the very best.",
+    "slug": "hospitality-design",
+    "title": "Hospitality Design",
+    "summary": "Boutique hotels, homestays, restaurants and cafes with a strong sense of place and hard-wearing details.",
     "description": [
-      "Premium care adds priority time slots, a dedicated coordinator and extended follow-up support.",
-      "Ideal for busy households and businesses that cannot afford delays."
+      "We design hospitality interiors that photograph beautifully and hold up to thousands of guests.",
+      "From a six-room homestay to a heritage hotel, we bring the same care to bathrooms, lighting and back-of-house as to the lobby."
     ],
-    "icon": "sparkles",
-    "features": ["Priority scheduling", "Dedicated coordinator", "Extended follow-up"],
-    "price": "From ₹2,999",
+    "icon": "building",
+    "features": [
+      "Concept and brand alignment",
+      "Guest room prototyping",
+      "FF&E specification and procurement",
+      "Lighting and acoustic design",
+      "Opening-day styling"
+    ],
+    "price": "From ₹3,500 / sq ft",
     "featured": true
   },
   {
-    "slug": "annual-plan",
-    "title": "Annual plan",
-    "summary": "Regular scheduled visits all year round at a discounted package price.",
+    "slug": "workplace-design",
+    "title": "Workplace Design",
+    "summary": "Offices, chambers and studios that are calm, quiet and good for focused work.",
     "description": [
-      "Set it and forget it. We schedule regular visits through the year and remind you before each one.",
-      "Annual plans include discounted pricing and priority support."
+      "Good workplaces are mostly about light, sound and storage. We plan all three before choosing a single chair.",
+      "We work around your business hours so the move is as easy as possible."
     ],
-    "icon": "calendar",
-    "features": ["Scheduled visits", "Reminders before each visit", "Package discount"],
+    "icon": "briefcase",
+    "features": [
+      "Workplace strategy and planning",
+      "Acoustic design",
+      "Furniture and joinery",
+      "Lighting and signage",
+      "After-hours fit-out"
+    ],
+    "price": "From ₹2,200 / sq ft",
     "featured": false
+  },
+  {
+    "slug": "bespoke-furniture",
+    "title": "Bespoke Furniture",
+    "summary": "Tables, beds, consoles and seating designed by the studio and made by hand in Pune.",
+    "description": [
+      "Our furniture is drawn in the studio and made by a small circle of carpenters, upholsterers and metalworkers we have worked with for years.",
+      "Solid timber, natural finishes and joinery you can repair, not replace."
+    ],
+    "icon": "hammer",
+    "features": [
+      "Design drawings and samples",
+      "Solid wood and natural finishes",
+      "Upholstery in Indian handloom",
+      "Delivery and installation"
+    ],
+    "price": "From ₹45,000 per piece",
+    "featured": false
+  },
+  {
+    "slug": "styling-and-art",
+    "title": "Styling & Art Curation",
+    "summary": "The final layer: art, objects, textiles and plants that make a finished home feel lived in.",
+    "description": [
+      "Perfect for a finished home that does not yet feel like yours, or as the last step of a full project.",
+      "We source from Indian artists, weavers and potters, and can work with pieces you already love."
+    ],
+    "icon": "palette",
+    "features": [
+      "Styling plan and mood board",
+      "Art and object sourcing",
+      "Rugs, cushions and curtains",
+      "One-day styling install"
+    ],
+    "price": "From ₹1,20,000",
+    "featured": true
   }
 ]

@@ -1,44 +1,38 @@
 /**
  * Data access layer. THE ONLY place that knows where content comes from.
  *
- * Today every function reads local JSON (content/*.json, data/*.json) and validates it
- * with the zod schemas in ./schema.ts. Later a backend can replace the bodies of these
- * functions (fetch from an API/CMS/DB) without touching any page or component,
- * as long as the return types stay the same.
- *
- * Rules:
- * - Pages and components never import JSON directly. They call these functions.
- * - Every getter is async, even though JSON is synchronous today.
- * - Server-only. Never import this file from a client component: it would bundle the
- *   content JSON into browser JS. Form submission lives in ./forms.ts (client-safe).
+ * Every function reads local JSON (content/*.json, data/*.json) and validates it
+ * with the zod schemas in ./schema.ts. Server-only.
  */
 import { z } from "zod";
 
 import {
+  clientsSchema,
   faqsSchema,
-  gallerySchema,
+  journalSchema,
   legalSchema,
+  processSchema,
   servicesSchema,
   siteSchema,
   statsSchema,
   teamSchema,
   testimonialsSchema,
+  workSchema,
+  type ClientItem,
   type Faq,
-  type GalleryItem,
+  type JournalPost,
   type LegalKey,
   type LegalPage,
+  type ProcessStep,
   type Service,
   type Site,
   type Stat,
   type TeamMember,
   type Testimonial,
   type UiStrings,
+  type WorkItem,
 } from "./schema";
 import { fillTemplate } from "./template";
-
-/* -------------------------------------------------------------------------- */
-/* Loading + validation                                                       */
-/* -------------------------------------------------------------------------- */
 
 function parse<T extends z.ZodType>(file: string, schema: T, data: unknown): z.output<T> {
   const result = schema.safeParse(data);
@@ -48,12 +42,11 @@ function parse<T extends z.ZodType>(file: string, schema: T, data: unknown): z.o
   return result.data;
 }
 
-/** Load + validate once per process. */
 function once<T>(load: () => Promise<T>): () => Promise<T> {
   let cached: Promise<T> | undefined;
   return () => {
     cached ??= load().catch((error: unknown) => {
-      cached = undefined; // do not cache failures
+      cached = undefined;
       throw error;
     });
     return cached;
@@ -69,6 +62,12 @@ const loadLegal = once(async () =>
 const loadServices = once(async () =>
   parse("data/services.json", servicesSchema, (await import("@data/services.json")).default),
 );
+const loadWork = once(async () =>
+  parse("data/work.json", workSchema, (await import("@data/work.json")).default),
+);
+const loadClients = once(async () =>
+  parse("data/clients.json", clientsSchema, (await import("@data/clients.json")).default),
+);
 const loadTeam = once(async () =>
   parse("data/team.json", teamSchema, (await import("@data/team.json")).default),
 );
@@ -79,11 +78,14 @@ const loadTestimonials = once(async () =>
     (await import("@data/testimonials.json")).default,
   ),
 );
+const loadJournal = once(async () =>
+  parse("data/journal.json", journalSchema, (await import("@data/journal.json")).default),
+);
+const loadProcess = once(async () =>
+  parse("data/process.json", processSchema, (await import("@data/process.json")).default),
+);
 const loadFaqs = once(async () =>
   parse("data/faqs.json", faqsSchema, (await import("@data/faqs.json")).default),
-);
-const loadGallery = once(async () =>
-  parse("data/gallery.json", gallerySchema, (await import("@data/gallery.json")).default),
 );
 const loadStats = once(async () =>
   parse("data/stats.json", statsSchema, (await import("@data/stats.json")).default),
@@ -105,7 +107,6 @@ export async function getPage<K extends keyof Site["pages"]>(key: K): Promise<Si
   return (await loadSite()).pages[key];
 }
 
-/** Values available to {{placeholders}} in legal.json and {name}/{year} in site.json strings. */
 export async function getTemplateVars(): Promise<Record<string, string>> {
   const site = await loadSite();
   const a = site.contact.address;
@@ -143,44 +144,63 @@ export async function getService(slug: string): Promise<Service | undefined> {
   return (await loadServices()).find((s) => s.slug === slug);
 }
 
+export async function getWork(): Promise<WorkItem[]> {
+  return loadWork();
+}
+
+export async function getFeaturedWork(): Promise<WorkItem[]> {
+  return (await loadWork()).filter((w) => w.featured);
+}
+
+export async function getWorkItem(slug: string): Promise<WorkItem | undefined> {
+  return (await loadWork()).find((w) => w.slug === slug);
+}
+
+export async function getClients(): Promise<ClientItem[]> {
+  return loadClients();
+}
+
+export async function getFeaturedClients(): Promise<ClientItem[]> {
+  return (await loadClients()).filter((c) => c.featured);
+}
+
 export async function getTeam(): Promise<TeamMember[]> {
   return loadTeam();
 }
 
-export async function getTestimonials(): Promise<Testimonial[]> {
-  return loadTestimonials();
+export async function getTestimonials(
+  filter: { service?: string; work?: string } = {},
+): Promise<Testimonial[]> {
+  return (await loadTestimonials()).filter(
+    (t) =>
+      (!filter.service || t.service === filter.service) &&
+      (!filter.work || t.work === filter.work),
+  );
 }
 
-export async function getFaqs(): Promise<Faq[]> {
-  return loadFaqs();
+export async function getJournalPosts(): Promise<JournalPost[]> {
+  return loadJournal();
 }
 
-export async function getGallery(): Promise<GalleryItem[]> {
-  return loadGallery();
+export async function getFeaturedJournalPosts(): Promise<JournalPost[]> {
+  return (await loadJournal()).filter((p) => p.featured);
+}
+
+export async function getJournalPost(slug: string): Promise<JournalPost | undefined> {
+  return (await loadJournal()).find((p) => p.slug === slug);
+}
+
+export async function getProcessSteps(): Promise<ProcessStep[]> {
+  return loadProcess();
+}
+
+export async function getFaqs(service?: string): Promise<Faq[]> {
+  const faqs = await loadFaqs();
+  return service ? faqs.filter((f) => f.services?.includes(service)) : faqs;
 }
 
 export async function getStats(): Promise<Stat[]> {
   return loadStats();
-}
-
-/** Collections whose items have a slug and can be fetched one by one. */
-type SluggedCollections = {
-  services: Service;
-};
-
-const itemResolvers: {
-  [C in keyof SluggedCollections]: (slug: string) => Promise<SluggedCollections[C] | undefined>;
-} = {
-  services: getService,
-};
-
-/** Generic single-item lookup by slug. Returns undefined when not found. */
-export async function getItem<C extends keyof SluggedCollections>(
-  collection: C,
-  slug: string,
-): Promise<SluggedCollections[C] | undefined> {
-  const resolve: (slug: string) => Promise<SluggedCollections[C] | undefined> = itemResolvers[collection];
-  return resolve(slug);
 }
 
 /* -------------------------------------------------------------------------- */
@@ -202,7 +222,6 @@ function fillLegalPage(page: LegalPage, vars: Record<string, string>): LegalPage
   };
 }
 
-/** Legal pages enabled in site.json compliance.legalPages, with placeholders filled in. */
 export async function getLegalPages(): Promise<LegalPage[]> {
   const [site, legal, vars] = await Promise.all([loadSite(), loadLegal(), getTemplateVars()]);
   const enabled = site.compliance.legalPages;

@@ -1,5 +1,38 @@
 [
-  { "name": "Asha Patil", "role": "Founder", "bio": "Started the business in 2015 and still leads every new project.", "sample": true },
-  { "name": "Rahul Deshmukh", "role": "Operations lead", "bio": "Makes sure every visit happens on time and to standard.", "sample": true },
-  { "name": "Neha Kulkarni", "role": "Customer care", "bio": "Your first point of contact for bookings and questions.", "sample": true }
+  {
+    "name": "Nandini Rao",
+    "role": "Founder & Principal Designer",
+    "bio": "Architect (CEPT) with 14 years in residential and hospitality interiors.",
+    "image": {
+      "src": "/images/team-1.webp",
+      "alt": "Designer's hands drafting a floor plan with a fine pen",
+      "width": 900,
+      "height": 1125
+    },
+    "sample": true
+  },
+  {
+    "name": "Kabir Shah",
+    "role": "Design Director",
+    "bio": "Leads joinery and bespoke furniture, and the studio's circle of Pune craftspeople.",
+    "image": {
+      "src": "/images/team-2.webp",
+      "alt": "Material samples of stone, timber and paint chips on a marble table",
+      "width": 900,
+      "height": 1125
+    },
+    "sample": true
+  },
+  {
+    "name": "Meera Joshi",
+    "role": "Head of Styling & Textiles",
+    "bio": "Sources art, handloom textiles and objects from makers across India.",
+    "image": {
+      "src": "/images/team-3.webp",
+      "alt": "Fabric samples and pattern sketches spread across a wooden workroom table",
+      "width": 900,
+      "height": 1125
+    },
+    "sample": true
+  }
 ]

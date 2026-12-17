@@ -43,7 +43,7 @@ export function MobileMenu({ links, cta, title, openLabel, closeLabel, externalL
         <NavLinks
           links={links}
           className="flex flex-col gap-1"
-          linkClassName="block px-3 py-3 text-base"
+          linkClassName="flex px-3 py-3 font-heading text-3xl tracking-normal normal-case text-foreground"
           externalLabel={externalLabel}
           onNavigate={close}
         />

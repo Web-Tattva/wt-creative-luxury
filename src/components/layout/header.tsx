@@ -10,17 +10,17 @@ import { SiteLogo } from "./site-logo";
 export function Header({ site }: { site: Site }) {
   const { ui, nav } = site;
   return (
-    <header className="sticky top-0 z-40 border-b bg-background/95">
+    <header className="sticky top-0 z-40 border-b border-border/70 bg-background">
       <Container className="flex h-header items-center justify-between gap-4">
         <SiteLogo site={site} homeLabel={ui.home} preload />
 
         <nav aria-label={ui.menuTitle} className="hidden lg:block">
-          <NavLinks links={nav.main} className="flex items-center gap-1" externalLabel={ui.externalLinkSuffix} />
+          <NavLinks links={nav.main} className="flex items-center gap-2" externalLabel={ui.externalLinkSuffix} />
         </nav>
 
         <div className="flex items-center gap-1">
           {site.features.themeToggle ? <ThemeToggle label={ui.toggleTheme} /> : null}
-          <Button asChild className="ml-2 hidden h-10 lg:inline-flex">
+          <Button asChild variant="outline" className="ml-3 hidden h-10 rounded-none border-foreground/70 bg-transparent px-5 text-xs tracking-[0.2em] uppercase shadow-none transition-colors duration-700 hover:bg-foreground hover:text-background lg:inline-flex">
             <SmartLink href={nav.cta.href} externalLabel={ui.externalLinkSuffix}>
               {nav.cta.label}
             </SmartLink>

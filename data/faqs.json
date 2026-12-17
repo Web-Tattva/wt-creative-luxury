@@ -1,7 +1,44 @@
 [
-  { "question": "Which areas do you serve?", "answer": "We serve all of Pune and nearby areas. Message us your location and we will confirm availability." },
-  { "question": "How do I book?", "answer": "Call us, send a WhatsApp message or use the contact form. We will confirm a time slot that suits you." },
-  { "question": "How much does it cost?", "answer": "Prices depend on the service. You always get a clear quote before any work starts, with no hidden charges." },
-  { "question": "Which payment methods do you accept?", "answer": "We accept UPI, cards, bank transfer and cash." },
-  { "question": "Can I reschedule?", "answer": "Yes. Let us know at least a few hours in advance and we will find a new slot." }
+  {
+    "question": "How much does interior design cost in Pune?",
+    "answer": "For full-home design and build we typically work between ₹2,800 and ₹5,000 per sq ft, including civil work, joinery, lighting and furniture, plus 18% GST. Design-only fees start at ₹350 per sq ft. Every proposal lists material, labour and our fee separately.",
+    "services": [
+      "full-home-interiors"
+    ]
+  },
+  {
+    "question": "How long does a full-home project take?",
+    "answer": "A 3 or 4 BHK apartment usually takes 5 to 8 months from first meeting to handover: about 6 to 8 weeks of design and 4 to 6 months on site. Villas and hospitality projects take longer.",
+    "services": [
+      "full-home-interiors",
+      "hospitality-design"
+    ]
+  },
+  {
+    "question": "Do you take on single rooms or kitchens only?",
+    "answer": "Yes. Modular kitchens, a main suite or styling a finished home are all welcome. Kitchens start from ₹6,50,000 and styling from ₹1,20,000.",
+    "services": [
+      "modular-kitchens",
+      "styling-and-art"
+    ]
+  },
+  {
+    "question": "Can you work with vastu?",
+    "answer": "Yes. Many of our clients follow vastu and we are happy to plan with your vastu consultant from the first layout, so it never feels like a compromise."
+  },
+  {
+    "question": "Who supervises the site?",
+    "answer": "A dedicated site supervisor visits daily and your designer visits weekly. You get a photo update every Friday and can visit with us any time."
+  },
+  {
+    "question": "Do you work outside Pune?",
+    "answer": "We regularly work in Mumbai, Alibaug and Goa, and take on hospitality projects across India. Travel is billed at cost.",
+    "services": [
+      "hospitality-design"
+    ]
+  },
+  {
+    "question": "What happens after handover?",
+    "answer": "We return after 30 days to fix anything that needs adjusting, and every project carries a 12-month warranty on our joinery and workmanship."
+  }
 ]

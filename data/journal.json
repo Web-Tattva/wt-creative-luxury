@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "choosing-natural-stone-for-indian-homes",
+    "title": "Choosing Natural Stone for Indian Homes",
+    "excerpt": "Marble, kota, granite or limestone? A calm guide to picking stone that suits our climate, our cooking and the way we clean.",
+    "category": "materials",
+    "categoryLabel": "Materials",
+    "publishedAt": "18 Nov 2026",
+    "readTime": "6 min read",
+    "author": "Kabir Shah",
+    "authorRole": "Design Director",
+    "cover": {
+      "src": "/images/journal-materials.webp",
+      "alt": "Fabric, paint and stone swatches arranged on a white marble surface",
+      "width": 1200,
+      "height": 800
+    },
+    "featured": true,
+    "tags": [
+      "Stone",
+      "Materials",
+      "Kitchens"
+    ],
+    "body": [
+      {
+        "heading": "Start with how the room is used",
+        "paragraphs": [
+          "A living room floor and a kitchen counter ask very different things of a stone. Before choosing by colour, list what the surface will meet every day: turmeric, hot vessels, water, sand from the balcony.",
+          "Polished Italian marble is beautiful in a bedroom and anxious work in a kitchen. Honed Indian granite or quartzite is far more forgiving."
+        ]
+      },
+      {
+        "heading": "Indian stones we return to",
+        "paragraphs": [
+          "Kota stone for verandas and courtyards, Udaipur green and Makrana white for quiet floors, black Absolute granite for hard-working counters. Sourced closer to home, they are often cheaper, greener and easier to repair."
+        ]
+      },
+      {
+        "heading": "Finish matters more than name",
+        "paragraphs": [
+          "A leathered or honed finish hides marks and feels warmer underfoot. Ask to see a large sample in your own light, morning and evening, before you commit."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "planning-a-calm-3bhk-layout",
+    "title": "Planning a Calm 3 BHK Layout",
+    "excerpt": "Most new apartments are planned for brochures, not for families. Small layout changes that make daily life quieter.",
+    "category": "planning",
+    "categoryLabel": "Planning",
+    "publishedAt": "02 Oct 2026",
+    "readTime": "5 min read",
+    "author": "Nandini Rao",
+    "authorRole": "Founder & Principal Designer",
+    "cover": {
+      "src": "/images/journal-layout.webp",
+      "alt": "Designer sketching a floor plan with a pen at a white desk",
+      "width": 1200,
+      "height": 800
+    },
+    "featured": true,
+    "tags": [
+      "Planning",
+      "Apartments",
+      "Vastu"
+    ],
+    "body": [
+      {
+        "heading": "Follow the morning",
+        "paragraphs": [
+          "Walk through your family's weekday morning, from the first tea to the school run. Where do people collide? That is where your plan needs more room or a second route."
+        ]
+      },
+      {
+        "heading": "Storage before furniture",
+        "paragraphs": [
+          "Plan for shoes, bags, cleaning supplies and the pooja items before choosing a sofa. When everything has a home, rooms stay calm without effort."
+        ]
+      },
+      {
+        "heading": "Keep one room flexible",
+        "paragraphs": [
+          "A study that can become a guest room, a nursery or a home office will serve you for decades. Avoid fixed beds and heavy built-ins there."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "layering-light-in-the-evening",
+    "title": "Layering Light for Calm Evenings",
+    "excerpt": "Why the best rooms have five dim lights instead of one bright one, and how to plan them from the start.",
+    "category": "lighting",
+    "categoryLabel": "Lighting",
+    "publishedAt": "14 Aug 2026",
+    "readTime": "4 min read",
+    "author": "Meera Joshi",
+    "authorRole": "Head of Styling & Textiles",
+    "cover": {
+      "src": "/images/journal-lighting.webp",
+      "alt": "Kitchen with warm under-shelf lighting, glass cabinets and a crystal pendant",
+      "width": 1200,
+      "height": 800
+    },
+    "featured": true,
+    "tags": [
+      "Lighting",
+      "Living",
+      "Kitchens"
+    ],
+    "body": [
+      {
+        "heading": "Three layers",
+        "paragraphs": [
+          "Ambient light to move around, task light where you read or chop, and accent light that picks out a wall, a plant or a painting. Plan all three on the electrical drawing, not after the false ceiling is closed."
+        ]
+      },
+      {
+        "heading": "Warm and low",
+        "paragraphs": [
+          "Choose 2700K lamps for living spaces and keep most fittings below eye level after sunset. The room feels calmer and faces look kinder."
+        ]
+      }
+    ]
+  }
+]
